@@ -1,0 +1,35 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Java / Maven (server/)
+server/target/
+server/logs/
+*.log
+
+# Python / uv (ai-engine/)
+ai-engine/.venv/
+ai-engine/__pycache__/
+ai-engine/.pytest_cache/
+ai-engine/.ruff_cache/
+**/__pycache__/
+*.py[cod]
+
+# Node / React (web/)
+web/node_modules/
+web/dist/
+web/.vite/
+web/coverage/
+
+# Test / Bench temporary artifacts
+eval/results/*.tmp
+bench/results/*.tmp

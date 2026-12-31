@@ -1,0 +1,68 @@
+# Production requires POSTGRES_PASSWORD, JWT_SECRET and INTERNAL_HMAC_SECRET; set DESKPILOT_CORS_ALLOWED_ORIGINS to the production domains.
+# DeskPilot 正式试点部署覆盖配置（配合 docker-compose.yml 使用）
+# 启动命令示例：
+#   docker-compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+#
+# 说明：
+# - 强制使用 prod profile + 纯结构空库基线（classpath:db/prod,classpath:db/common），不导入任何演示租户/文章/工单。
+# - 默认启用 HUMAN_ONLY（纯人工模式），关闭模拟工具与模拟大模型，前端关闭演示登录面板。
+# - 如需开启 AI_ASSIST 或 FULL_AI，请显式配置 LLM_API_KEY / EMBEDDING_API_KEY 并设置 DESKPILOT_DEPLOYMENT_MODE 与 ENABLE_STREAM_WORKER=true。
+
+services:
+  postgres:
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}
+    mem_limit: 1g
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+
+  redis:
+    mem_limit: 512m
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+
+  server:
+    mem_limit: 1536m
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET must be set}
+      INTERNAL_HMAC_SECRET: ${INTERNAL_HMAC_SECRET:?INTERNAL_HMAC_SECRET must be set}
+      SPRING_PROFILES_ACTIVE: prod
+      FLYWAY_LOCATIONS: classpath:db/prod,classpath:db/common
+      DESKPILOT_DEPLOYMENT_MODE: ${DESKPILOT_DEPLOYMENT_MODE:-HUMAN_ONLY}
+      DESKPILOT_ALLOW_MOCK_TOOLS: "false"
+
+  ai-engine:
+    mem_limit: 1536m
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be set}
+      INTERNAL_HMAC_SECRET: ${INTERNAL_HMAC_SECRET:?INTERNAL_HMAC_SECRET must be set}
+      LLM_MOCK_MODE: "false"
+      ENABLE_STREAM_WORKER: ${ENABLE_STREAM_WORKER:-false}
+
+  web:
+    mem_limit: 256m
+    logging:
+      driver: json-file
+      options:
+        max-size: "20m"
+        max-file: "5"
+    build:
+      args:
+        VITE_DEMO_MODE: "false"

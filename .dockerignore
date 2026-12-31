@@ -1,0 +1,8 @@
+.git/
+server/target/
+ai-engine/.venv/
+ai-engine/__pycache__/
+ai-engine/.pytest_cache/
+web/node_modules/
+web/dist/
+*.log
