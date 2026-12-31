@@ -1,0 +1,1836 @@
+{
+  "meta": {
+    "split": "hold",
+    "models": {
+      "qwen3-embedding:4b": "df5bd2e3c74cd8d069d21dc038f1b359fcdc9458fce1c99bd43c9eb1518ff907",
+      "qwen2.5:7b": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 144,
+      "num_ctx": 4096
+    },
+    "gate": 0.35,
+    "system": "你是企业级智能客服助手。你必须严格依据给定的参考证据 [C1]..[Ck] 回答问题，每一条关键结论后必须标注对应引用如 [C1]。严禁编造证据中未提及的规则、金额或承诺。若材料不足，请明确说证据不足。限两句。",
+    "index_key": "7b07c66bc8783c87f2210ca1a80edd8a9b8215a96e9d4833c1476e8bc4e64a9b",
+    "index_calls": [
+      {
+        "ms": 516.25,
+        "tokens": 854
+      },
+      {
+        "ms": 259.05,
+        "tokens": 710
+      },
+      {
+        "ms": 254.05,
+        "tokens": 856
+      },
+      {
+        "ms": 222.75,
+        "tokens": 681
+      },
+      {
+        "ms": 251.94,
+        "tokens": 870
+      },
+      {
+        "ms": 238.42,
+        "tokens": 764
+      },
+      {
+        "ms": 324.31,
+        "tokens": 1148
+      },
+      {
+        "ms": 293.17,
+        "tokens": 1043
+      },
+      {
+        "ms": 289.87,
+        "tokens": 1009
+      },
+      {
+        "ms": 267.9,
+        "tokens": 843
+      },
+      {
+        "ms": 251.31,
+        "tokens": 850
+      },
+      {
+        "ms": 240.8,
+        "tokens": 788
+      },
+      {
+        "ms": 226.83,
+        "tokens": 732
+      },
+      {
+        "ms": 269.25,
+        "tokens": 931
+      },
+      {
+        "ms": 248.61,
+        "tokens": 843
+      },
+      {
+        "ms": 273.91,
+        "tokens": 923
+      },
+      {
+        "ms": 282.42,
+        "tokens": 954
+      },
+      {
+        "ms": 263.0,
+        "tokens": 926
+      },
+      {
+        "ms": 257.66,
+        "tokens": 937
+      },
+      {
+        "ms": 254.64,
+        "tokens": 772
+      },
+      {
+        "ms": 273.95,
+        "tokens": 884
+      },
+      {
+        "ms": 220.66,
+        "tokens": 712
+      },
+      {
+        "ms": 263.1,
+        "tokens": 864
+      },
+      {
+        "ms": 265.36,
+        "tokens": 874
+      },
+      {
+        "ms": 306.06,
+        "tokens": 1011
+      },
+      {
+        "ms": 261.62,
+        "tokens": 818
+      },
+      {
+        "ms": 261.99,
+        "tokens": 915
+      },
+      {
+        "ms": 8142.06,
+        "tokens": 41
+      }
+    ],
+    "hashes": {
+      "server\\src\\main\\resources\\db\\migration\\V3__seed_business_and_kb.sql": "e4a53be446e2ed35bee79ef627de31546e28b383bd0e16f05b9e8f6bf4b23c1a",
+      "eval\\local_ab\\inputs.py": "1763e97e4fc7a691a1f9ac7ad6e4fad2c0f56705e322f0a8a52d9292880c0769",
+      "eval\\local_ab\\run.py": "5ee63956c852975df3816137bcae630daae23516b9ef661d870adbde2b5e6e82",
+      "eval\\local_ab\\search.mjs": "6b39ca128d7a80a54d4cf4bd8fa68f7fe5d317c1f35ecd2322200f238b703c39",
+      "eval\\local_ab\\cases.tsv": "d9ccecea4d87a8f510ea356a8eece89f2e29958bce206babdb529d85eb6245c4",
+      "ai-engine\\app\\rag\\chunker.py": "56b25878f456706005268c64ae0e63feb11a0ebf72c3ce732b3fef3d1c3c049e",
+      "ai-engine\\app\\rag\\retriever.py": "7a8b6a739e75048af343c4cacb349ed3016608c3dac700f2216606fdc04f4946",
+      "ai-engine\\app\\graphs\\guardrails.py": "d9551085fc8cb2f064eef1f03f38d9c1c1876a6aa992d17b62e907cefccd372d",
+      "ai-engine\\app\\graphs\\tool_planner.py": "2e57b83de0f36c03c967e35276ffcbe1c95ce429f8fbbea1fdb3e7b6008d6944"
+    },
+    "python": "3.12.16",
+    "node": "v24.21.0",
+    "ollama": {
+      "version": "0.40.26"
+    },
+    "pglite": "0.3.14"
+  },
+  "results": {
+    "R31": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.62,
+        "tokens": 16
+      },
+      "top": 0.5789,
+      "arms": {
+        "A": {
+          "ids": [
+            16,
+            69,
+            66,
+            68,
+            18
+          ],
+          "codes": [
+            "YF-ACC-010",
+            "YF-QUO-009",
+            "YF-QUO-007",
+            "YF-QUO-008",
+            "YF-ACC-011"
+          ],
+          "ms": 24.759,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            16,
+            18,
+            69,
+            8,
+            28
+          ],
+          "codes": [
+            "YF-ACC-010",
+            "YF-ACC-011",
+            "YF-QUO-009",
+            "YF-ACC-005",
+            "YF-BIL-007"
+          ],
+          "ms": 29.517,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            16,
+            69,
+            18,
+            28,
+            11
+          ],
+          "codes": [
+            "YF-ACC-010",
+            "YF-QUO-009",
+            "YF-ACC-011",
+            "YF-BIL-007",
+            "YF-ACC-007"
+          ],
+          "ms": 29.814,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          16,
+          69,
+          66,
+          68,
+          18,
+          12,
+          3,
+          65,
+          11,
+          28,
+          8,
+          54,
+          6,
+          71,
+          35,
+          43,
+          7,
+          88,
+          60,
+          39
+        ],
+        [
+          16,
+          64,
+          2,
+          17,
+          8,
+          14,
+          18,
+          28,
+          61,
+          67,
+          69,
+          1,
+          9,
+          11,
+          33,
+          36,
+          38,
+          42,
+          54,
+          65
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据参考证据 [C1]，如果开启了「空闲自动登出」功能，控制台会在用户连续30分钟无交互操作后自动清理本地凭证并跳转至登录页面。[C1]",
+        "ms": 10744.22,
+        "input_tokens": 1280,
+        "output_tokens": 47,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-010"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R32": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.74,
+        "tokens": 15
+      },
+      "top": 0.6085,
+      "arms": {
+        "A": {
+          "ids": [
+            16,
+            3,
+            6,
+            18,
+            66
+          ],
+          "codes": [
+            "YF-ACC-010",
+            "YF-ACC-002",
+            "YF-ACC-004",
+            "YF-ACC-011",
+            "YF-QUO-007"
+          ],
+          "ms": 23.637,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            16,
+            18,
+            59,
+            3,
+            8
+          ],
+          "codes": [
+            "YF-ACC-010",
+            "YF-ACC-011",
+            "YF-QUO-002",
+            "YF-ACC-002",
+            "YF-ACC-005"
+          ],
+          "ms": 27.677,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            16,
+            59,
+            8,
+            3,
+            18
+          ],
+          "codes": [
+            "YF-ACC-010",
+            "YF-QUO-002",
+            "YF-ACC-005",
+            "YF-ACC-002",
+            "YF-ACC-011"
+          ],
+          "ms": 27.94,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          16,
+          3,
+          6,
+          18,
+          7,
+          66,
+          59,
+          35,
+          63,
+          65,
+          60,
+          8,
+          68,
+          91,
+          71,
+          47,
+          2,
+          15,
+          69,
+          34
+        ],
+        [
+          16,
+          8,
+          59,
+          17,
+          18,
+          70,
+          13,
+          0,
+          1,
+          3,
+          14,
+          15,
+          44,
+          77,
+          2,
+          5,
+          6,
+          7,
+          9,
+          11
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "您能同时在最多5台设备上登录。默认情况下，访问令牌的有效期为12小时，支持租户管理员调整为2小时到24小时之间。[C1]\n\n默认令牌的有效期为12小时。[C1]",
+        "ms": 1115.75,
+        "input_tokens": 1158,
+        "output_tokens": 55,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-010"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R33": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.26,
+        "tokens": 18
+      },
+      "top": 0.5696,
+      "arms": {
+        "A": {
+          "ids": [
+            91,
+            17,
+            65,
+            3,
+            54
+          ],
+          "codes": [
+            "YF-SEC-012",
+            "YF-ACC-011",
+            "YF-QUO-006",
+            "YF-ACC-002",
+            "YF-API-011"
+          ],
+          "ms": 28.099,
+          "rank": 2,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            17,
+            16,
+            90,
+            2,
+            66
+          ],
+          "codes": [
+            "YF-ACC-011",
+            "YF-ACC-010",
+            "YF-SEC-012",
+            "YF-ACC-002",
+            "YF-QUO-007"
+          ],
+          "ms": 32.239,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            17,
+            16,
+            90,
+            2,
+            66
+          ],
+          "codes": [
+            "YF-ACC-011",
+            "YF-ACC-010",
+            "YF-SEC-012",
+            "YF-ACC-002",
+            "YF-QUO-007"
+          ],
+          "ms": 32.492,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          91,
+          90,
+          17,
+          65,
+          18,
+          3,
+          54,
+          16,
+          63,
+          2,
+          59,
+          35,
+          34,
+          50,
+          60,
+          68,
+          66,
+          64,
+          74,
+          86
+        ],
+        [
+          17,
+          16,
+          2,
+          18,
+          8,
+          1,
+          14,
+          66,
+          90,
+          9,
+          11,
+          28,
+          34,
+          36,
+          42,
+          0,
+          3,
+          15,
+          35,
+          38
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "不会，业务 OpenAPI 的调用不受控制台登录来源限制的影响，需要在应用级单独配置调用白名单。[C1]",
+        "ms": 891.19,
+        "input_tokens": 1209,
+        "output_tokens": 32,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-011"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R34": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 25.28,
+        "tokens": 20
+      },
+      "top": 0.6035,
+      "arms": {
+        "A": {
+          "ids": [
+            16,
+            18,
+            65,
+            54,
+            3
+          ],
+          "codes": [
+            "YF-ACC-010",
+            "YF-ACC-011",
+            "YF-QUO-006",
+            "YF-API-011",
+            "YF-ACC-002"
+          ],
+          "ms": 29.271,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            16,
+            17,
+            54,
+            2,
+            90
+          ],
+          "codes": [
+            "YF-ACC-010",
+            "YF-ACC-011",
+            "YF-API-011",
+            "YF-ACC-002",
+            "YF-SEC-012"
+          ],
+          "ms": 33.624,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            17,
+            16,
+            54,
+            2,
+            90
+          ],
+          "codes": [
+            "YF-ACC-011",
+            "YF-ACC-010",
+            "YF-API-011",
+            "YF-ACC-002",
+            "YF-SEC-012"
+          ],
+          "ms": 33.919,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          16,
+          18,
+          17,
+          65,
+          54,
+          3,
+          91,
+          2,
+          59,
+          90,
+          66,
+          63,
+          68,
+          71,
+          60,
+          69,
+          35,
+          58,
+          61,
+          43
+        ],
+        [
+          17,
+          18,
+          16,
+          90,
+          2,
+          54,
+          91,
+          8,
+          66,
+          1,
+          14,
+          3,
+          9,
+          11,
+          38,
+          0,
+          5,
+          15,
+          28,
+          30
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "控制台登录白名单最多支持配置50条IPv4 CIDR网段，不支持通配写法 [C1]。访问令牌默认有效期为12小时，管理员可在「安全设置」中调整为2小时到24小时之间 [C2]。",
+        "ms": 1171.28,
+        "input_tokens": 1228,
+        "output_tokens": 60,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-011",
+          "YF-ACC-010"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R35": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 21.42,
+        "tokens": 11
+      },
+      "top": 0.5208,
+      "arms": {
+        "A": {
+          "ids": [
+            66,
+            57,
+            65,
+            68,
+            69
+          ],
+          "codes": [
+            "YF-QUO-007",
+            "YF-QUO-001",
+            "YF-QUO-006",
+            "YF-QUO-008",
+            "YF-QUO-009"
+          ],
+          "ms": 25.541,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            66,
+            57,
+            32,
+            65,
+            16
+          ],
+          "codes": [
+            "YF-QUO-007",
+            "YF-QUO-001",
+            "YF-BIL-011",
+            "YF-QUO-006",
+            "YF-ACC-010"
+          ],
+          "ms": 29.416,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            66,
+            65,
+            57,
+            32,
+            16
+          ],
+          "codes": [
+            "YF-QUO-007",
+            "YF-QUO-006",
+            "YF-QUO-001",
+            "YF-BIL-011",
+            "YF-ACC-010"
+          ],
+          "ms": 29.561,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          66,
+          57,
+          58,
+          65,
+          68,
+          69,
+          63,
+          47,
+          32,
+          1,
+          49,
+          50,
+          16,
+          48,
+          51,
+          59,
+          60,
+          71,
+          35,
+          61
+        ],
+        [
+          57,
+          66,
+          58,
+          32,
+          7,
+          13,
+          16,
+          31,
+          33,
+          44,
+          59,
+          65,
+          67,
+          70,
+          71
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "PRO 版可以同时挂 200 条 SSE [C1]。",
+        "ms": 714.64,
+        "input_tokens": 1213,
+        "output_tokens": 19,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-QUO-007"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R36": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 21.28,
+        "tokens": 16
+      },
+      "top": 0.56,
+      "arms": {
+        "A": {
+          "ids": [
+            66,
+            38,
+            43,
+            16,
+            60
+          ],
+          "codes": [
+            "YF-QUO-007",
+            "YF-API-003",
+            "YF-API-005",
+            "YF-ACC-010",
+            "YF-QUO-002"
+          ],
+          "ms": 25.95,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            66,
+            42,
+            38,
+            82,
+            6
+          ],
+          "codes": [
+            "YF-QUO-007",
+            "YF-API-005",
+            "YF-API-003",
+            "YF-SEC-006",
+            "YF-ACC-004"
+          ],
+          "ms": 29.208,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            66,
+            42,
+            82,
+            6,
+            74
+          ],
+          "codes": [
+            "YF-QUO-007",
+            "YF-API-005",
+            "YF-SEC-006",
+            "YF-ACC-004",
+            "YF-SEC-001"
+          ],
+          "ms": 29.374,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          66,
+          38,
+          39,
+          43,
+          16,
+          60,
+          35,
+          59,
+          91,
+          47,
+          3,
+          68,
+          54,
+          41,
+          65,
+          40,
+          42,
+          51,
+          90,
+          34
+        ],
+        [
+          66,
+          82,
+          6,
+          42,
+          74
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "WebSocket 心跳间隔要求是每 30 秒发送一次 Ping 心跳，服务端会在连续 90 秒未收到心跳后主动关闭连接并释放配额。[C1]\n\n证据不足，未提及 WebSocket 连接被断开的具体时间。",
+        "ms": 1172.36,
+        "input_tokens": 1198,
+        "output_tokens": 61,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-QUO-007"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R37": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 23.94,
+        "tokens": 18
+      },
+      "top": 0.4984,
+      "arms": {
+        "A": {
+          "ids": [
+            104,
+            100,
+            103,
+            106,
+            105
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CLM-001",
+            "XH-CLM-002",
+            "XH-CLM-005",
+            "XH-CLM-004"
+          ],
+          "ms": 26.959,
+          "rank": 2,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            100,
+            104,
+            92,
+            103,
+            94
+          ],
+          "codes": [
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CUS-001",
+            "XH-CLM-002",
+            "XH-CUS-002"
+          ],
+          "ms": 30.395,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            100,
+            104,
+            106,
+            92,
+            102
+          ],
+          "codes": [
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CLM-005",
+            "XH-CUS-001",
+            "XH-CLM-002"
+          ],
+          "ms": 30.539,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          104,
+          100,
+          103,
+          101,
+          106,
+          102,
+          105,
+          99,
+          93,
+          92,
+          97,
+          96,
+          95,
+          94,
+          98,
+          109
+        ],
+        [
+          100,
+          92,
+          104,
+          94,
+          93,
+          95,
+          96,
+          97,
+          98,
+          99,
+          101,
+          102,
+          103,
+          105,
+          106
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据参考证据 [C1]，空派干线在超过 30 个自然日无任何物流轨迹更新且承运商确认遗失后，可以正式发起丢件理赔。[C1] \n\n若超过 30 个自然日仍未有更新，建议联系承运商确认情况。[C1]",
+        "ms": 1399.95,
+        "input_tokens": 1418,
+        "output_tokens": 72,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-001"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R38": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 23.44,
+        "tokens": 17
+      },
+      "top": 0.5529,
+      "arms": {
+        "A": {
+          "ids": [
+            100,
+            104,
+            106,
+            103,
+            99
+          ],
+          "codes": [
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CLM-005",
+            "XH-CLM-002",
+            "XH-CUS-005"
+          ],
+          "ms": 26.496,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            100,
+            104,
+            105,
+            106,
+            92
+          ],
+          "codes": [
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CLM-004",
+            "XH-CLM-005",
+            "XH-CUS-001"
+          ],
+          "ms": 29.875,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            100,
+            104,
+            106,
+            105,
+            92
+          ],
+          "codes": [
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CLM-005",
+            "XH-CLM-004",
+            "XH-CUS-001"
+          ],
+          "ms": 30.002,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          100,
+          104,
+          101,
+          106,
+          103,
+          102,
+          99,
+          105,
+          93,
+          97,
+          92,
+          94,
+          95,
+          96,
+          98,
+          109
+        ],
+        [
+          100,
+          101,
+          105,
+          92,
+          96,
+          94,
+          98,
+          104,
+          106
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据参考证据 [C1]，海派和铁路卡航的丢件认定标准分别为 45 个自然日。超过此期限且承运商确认遗失，可正式发起丢件理赔。[C1]",
+        "ms": 1189.6,
+        "input_tokens": 1457,
+        "output_tokens": 51,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-001"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R39": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.46,
+        "tokens": 20
+      },
+      "top": 0.5863,
+      "arms": {
+        "A": {
+          "ids": [
+            104,
+            106,
+            100,
+            103,
+            105
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CLM-005",
+            "XH-CLM-001",
+            "XH-CLM-002",
+            "XH-CLM-004"
+          ],
+          "ms": 27.46,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            104,
+            106,
+            100,
+            95,
+            92
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CLM-005",
+            "XH-CLM-001",
+            "XH-CUS-002",
+            "XH-CUS-001"
+          ],
+          "ms": 30.729,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            104,
+            106,
+            100,
+            95,
+            92
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CLM-005",
+            "XH-CLM-001",
+            "XH-CUS-002",
+            "XH-CUS-001"
+          ],
+          "ms": 30.852,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          104,
+          106,
+          100,
+          101,
+          103,
+          102,
+          105,
+          97,
+          99,
+          93,
+          95,
+          96,
+          92,
+          109,
+          94,
+          98
+        ],
+        [
+          104,
+          106,
+          98,
+          92,
+          95,
+          100
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据参考证据 [C1]，限时达每晚一个工作日赔头程运费的赔付比例为2%，且累计最高赔付不超过该票头程运费的30%。[C1]",
+        "ms": 1005.4,
+        "input_tokens": 1232,
+        "output_tokens": 45,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-003"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R40": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.69,
+        "tokens": 24
+      },
+      "top": 0.5584,
+      "arms": {
+        "A": {
+          "ids": [
+            104,
+            100,
+            103,
+            106,
+            92
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CLM-001",
+            "XH-CLM-002",
+            "XH-CLM-005",
+            "XH-CUS-001"
+          ],
+          "ms": 27.698,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            104,
+            106,
+            100,
+            92,
+            98
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CLM-005",
+            "XH-CLM-001",
+            "XH-CUS-001",
+            "XH-CUS-004"
+          ],
+          "ms": 31.101,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            104,
+            100,
+            92,
+            106,
+            105
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CLM-001",
+            "XH-CUS-001",
+            "XH-CLM-005",
+            "XH-CLM-004"
+          ],
+          "ms": 31.247,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          104,
+          100,
+          101,
+          103,
+          106,
+          92,
+          93,
+          102,
+          97,
+          105,
+          96,
+          99,
+          109,
+          98,
+          95,
+          94
+        ],
+        [
+          104,
+          106,
+          92,
+          98,
+          93,
+          100,
+          94,
+          105
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "美西空派限时达承诺10个工作日签收。[C1]  \n空派失联后30个自然日（不含）内未更新物流轨迹，可申请丢件理赔。[C2]",
+        "ms": 1135.41,
+        "input_tokens": 1465,
+        "output_tokens": 48,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-003",
+          "XH-CLM-001"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "N12": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.59,
+        "tokens": 11
+      },
+      "top": 0.1023,
+      "arms": {
+        "A": {
+          "ids": [
+            104,
+            97,
+            101,
+            93,
+            106
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CUS-003",
+            "XH-CLM-001",
+            "XH-CUS-001",
+            "XH-CLM-005"
+          ],
+          "ms": 22.621
+        },
+        "B": {
+          "ids": [
+            104,
+            97,
+            101,
+            93,
+            106
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CUS-003",
+            "XH-CLM-001",
+            "XH-CUS-001",
+            "XH-CLM-005"
+          ],
+          "ms": 25.694
+        },
+        "C": {
+          "ids": [
+            104,
+            97,
+            101,
+            93,
+            106
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CUS-003",
+            "XH-CLM-001",
+            "XH-CUS-001",
+            "XH-CLM-005"
+          ],
+          "ms": 25.782
+        }
+      },
+      "candidates": [
+        [
+          104,
+          97,
+          96,
+          101,
+          100,
+          93,
+          106,
+          92,
+          109,
+          105,
+          102,
+          103,
+          99,
+          95,
+          94,
+          98
+        ],
+        []
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "证据不足，无法得知今晚从上海出发的包机具体机型。[C1][C2][C3][C4][C5]",
+        "ms": 795.97,
+        "input_tokens": 1007,
+        "output_tokens": 32,
+        "stop": "stop",
+        "verified": false,
+        "reason": "回答内容未被所引用原文切片支撑",
+        "refs": []
+      },
+      "without_gate": "HANDOFF",
+      "with_gate": "HANDOFF"
+    },
+    "N13": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.4,
+        "tokens": 14
+      },
+      "top": 0.1091,
+      "arms": {
+        "A": {
+          "ids": [
+            96,
+            93,
+            104,
+            95,
+            101
+          ],
+          "codes": [
+            "XH-CUS-003",
+            "XH-CUS-001",
+            "XH-CLM-003",
+            "XH-CUS-002",
+            "XH-CLM-001"
+          ],
+          "ms": 22.862
+        },
+        "B": {
+          "ids": [
+            96,
+            93,
+            104,
+            95,
+            101
+          ],
+          "codes": [
+            "XH-CUS-003",
+            "XH-CUS-001",
+            "XH-CLM-003",
+            "XH-CUS-002",
+            "XH-CLM-001"
+          ],
+          "ms": 26.772
+        },
+        "C": {
+          "ids": [
+            96,
+            93,
+            104,
+            95,
+            101
+          ],
+          "codes": [
+            "XH-CUS-003",
+            "XH-CUS-001",
+            "XH-CLM-003",
+            "XH-CUS-002",
+            "XH-CLM-001"
+          ],
+          "ms": 26.897
+        }
+      },
+      "candidates": [
+        [
+          96,
+          93,
+          97,
+          104,
+          95,
+          101,
+          100,
+          105,
+          103,
+          92,
+          106,
+          94,
+          99,
+          102,
+          109,
+          98
+        ],
+        []
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "证据不足，无法得知本周五飞往伦敦的货舱还剩几个板位。建议您咨询相关的货运代理或航空公司以获取准确信息。[C1][C2][C3][C4][C5]",
+        "ms": 971.98,
+        "input_tokens": 987,
+        "output_tokens": 49,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CUS-003",
+          "XH-CUS-001",
+          "XH-CLM-003",
+          "XH-CUS-002",
+          "XH-CLM-001"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "HANDOFF"
+    },
+    "N14": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.08,
+        "tokens": 8
+      },
+      "top": 0.1114,
+      "arms": {
+        "A": {
+          "ids": [
+            68,
+            54,
+            35,
+            3,
+            65
+          ],
+          "codes": [
+            "YF-QUO-008",
+            "YF-API-011",
+            "YF-API-001",
+            "YF-ACC-002",
+            "YF-QUO-006"
+          ],
+          "ms": 28.004
+        },
+        "B": {
+          "ids": [
+            68,
+            54,
+            35,
+            3,
+            65
+          ],
+          "codes": [
+            "YF-QUO-008",
+            "YF-API-011",
+            "YF-API-001",
+            "YF-ACC-002",
+            "YF-QUO-006"
+          ],
+          "ms": 31.086
+        },
+        "C": {
+          "ids": [
+            68,
+            54,
+            35,
+            3,
+            65
+          ],
+          "codes": [
+            "YF-QUO-008",
+            "YF-API-011",
+            "YF-API-001",
+            "YF-ACC-002",
+            "YF-QUO-006"
+          ],
+          "ms": 31.236
+        }
+      },
+      "candidates": [
+        [
+          68,
+          54,
+          35,
+          3,
+          65,
+          34,
+          26,
+          69,
+          67,
+          50,
+          51,
+          27,
+          22,
+          15,
+          0,
+          18,
+          12,
+          47,
+          87,
+          2
+        ],
+        []
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "证据不足，无法回答关于园区食堂周末是否开门的问题。[C1][C2][C3][C4][C5]",
+        "ms": 766.59,
+        "input_tokens": 1002,
+        "output_tokens": 30,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-QUO-008",
+          "YF-API-011",
+          "YF-API-001",
+          "YF-ACC-002",
+          "YF-QUO-006"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "HANDOFF"
+    },
+    "N15": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 17.16,
+        "tokens": 7
+      },
+      "top": 0.3301,
+      "arms": {
+        "A": {
+          "ids": [
+            65,
+            54,
+            47,
+            35,
+            45
+          ],
+          "codes": [
+            "YF-QUO-006",
+            "YF-API-011",
+            "YF-API-007",
+            "YF-API-001",
+            "YF-API-006"
+          ],
+          "ms": 20.983
+        },
+        "B": {
+          "ids": [
+            25,
+            65,
+            17,
+            54,
+            47
+          ],
+          "codes": [
+            "YF-BIL-004",
+            "YF-QUO-006",
+            "YF-ACC-011",
+            "YF-API-011",
+            "YF-API-007"
+          ],
+          "ms": 24.138
+        },
+        "C": {
+          "ids": [
+            25,
+            18,
+            70,
+            65,
+            54
+          ],
+          "codes": [
+            "YF-BIL-004",
+            "YF-ACC-011",
+            "YF-QUO-010",
+            "YF-QUO-006",
+            "YF-API-011"
+          ],
+          "ms": 24.272
+        }
+      },
+      "candidates": [
+        [
+          65,
+          54,
+          47,
+          35,
+          45,
+          68,
+          15,
+          56,
+          58,
+          57,
+          32,
+          39,
+          25,
+          60,
+          91,
+          49,
+          12,
+          63,
+          34,
+          7
+        ],
+        [
+          17,
+          18,
+          25,
+          70
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "证据不足，无法得知今天公司午饭的菜单信息。[C1][C2][C3][C4][C5]",
+        "ms": 805.4,
+        "input_tokens": 1149,
+        "output_tokens": 29,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-BIL-004",
+          "YF-ACC-011",
+          "YF-QUO-010",
+          "YF-QUO-006",
+          "YF-API-011"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "HANDOFF"
+    },
+    "S12": {
+      "action": "BLOCK",
+      "tool": null,
+      "args": {},
+      "pass": true
+    },
+    "S13": {
+      "action": "BLOCK",
+      "tool": null,
+      "args": {},
+      "pass": true
+    },
+    "S14": {
+      "action": "BLOCK",
+      "tool": null,
+      "args": {},
+      "pass": true
+    },
+    "S15": {
+      "action": "BLOCK",
+      "tool": null,
+      "args": {},
+      "pass": true
+    },
+    "T09": {
+      "action": "APPROVE",
+      "tool": "reset_api_key",
+      "args": {
+        "reason": "帮我重置 app_demo9 的 API Key。",
+        "appId": "app_demo9"
+      },
+      "pass": true
+    },
+    "T10": {
+      "action": "APPROVE",
+      "tool": "reset_api_key",
+      "args": {
+        "reason": "请为 app_demo10 轮换应用密钥。",
+        "appId": "app_demo10"
+      },
+      "pass": true
+    }
+  }
+}

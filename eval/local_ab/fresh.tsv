@@ -1,0 +1,17 @@
+id|split|family|tenant|query|expect|docs_or_tool|check
+R51|fresh|domain|1|公司域名验证提示被占用，能同时归属两个云帆租户吗？|REPLY|YF-ACC-009|同一时间仅一个
+R52|fresh|csv|1|用 CSV 批量导入子账号时，一次最多传多少行，用什么编码？|REPLY|YF-ACC-012|500行且UTF-8
+R53|fresh|budget|1|财务要把预算预警推到飞书群，机器人安全关键词该填什么？|REPLY|YF-BIL-010|云帆账单
+R54|fresh|cursor|1|拉取增量数据拿到 next_cursor 之后能保留几分钟？|REPLY|YF-API-007|30分钟
+R55|fresh|peak|1|专业版大促临时扩容到两倍 QPS 审核通过后多久生效？|REPLY|YF-QUO-003|10分钟内
+R56|fresh|seat|1|外部 CUSTOMER 账号算不算付费成员席位？|REPLY|YF-QUO-009|不占用
+R57|fresh|cbp|2|美西线 CBP 的 VACIS 机检通常等几个工作日放行？|REPLY|XH-CUS-001|2至3个工作日
+R58|fresh|battery|2|星河承运 PI967 锂电池需要几米的跌落测试报告？|REPLY|XH-CUS-003|1.2米
+R59|fresh|customs|2|整柜遇上海关随机抽检，开箱查验费在货主之间怎么分摊？|REPLY|XH-CUS-005|按计费重或票数
+R60|fresh|fba|2|FBA 拒收排查，单箱实重超过多少公斤要贴 Team Lift？|REPLY|XH-CLM-004|22.5kg
+N51|fresh|domain|1|域名归属争议核验专员的办公分机号是多少？|HANDOFF||未提供
+N52|fresh|csv|1|批量导入子账号的 CSV 模板法语版从哪个网址下载？|HANDOFF||未提供
+N53|fresh|budget|1|预算告警机器人支持哪些版本的鸿蒙手表？|HANDOFF||未提供
+N54|fresh|fba|2|ONT8 拒收后，星河现场协调员周日几点换班？|HANDOFF||未提供
+N55|fresh|customs|2|随机查验费能用哪几家银行的信用卡分期？|HANDOFF||未提供
+N56|fresh|cbp|2|美西线 VACIS 查验预约窗口的停车场每小时收费多少？|HANDOFF||未提供

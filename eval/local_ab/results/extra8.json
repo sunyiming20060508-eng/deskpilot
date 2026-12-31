@@ -1,0 +1,325 @@
+{
+  "models": {
+    "qwen3-embedding:4b": "df5bd2e3c74cd8d069d21dc038f1b359fcdc9458fce1c99bd43c9eb1518ff907",
+    "qwen2.5:7b": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+  },
+  "cases": [
+    {
+      "tenant": "1",
+      "query": "接收 Webhook 返回 503，算投递成功吗？",
+      "docs_or_tool": "YF-API-003",
+      "check": "失败",
+      "id": "0",
+      "expect": "REPLY",
+      "arm": {
+        "ids": [
+          38,
+          49,
+          36,
+          91,
+          51
+        ],
+        "codes": [
+          "YF-API-003",
+          "YF-API-008",
+          "YF-API-002",
+          "YF-SEC-012",
+          "YF-API-009"
+        ],
+        "ms": 33.247,
+        "rank": 1,
+        "all_docs": true
+      },
+      "top": 0.6435,
+      "generation": {
+        "answer": "根据 [C1]，接收端必须在 5 秒内返回 HTTP `2xx` 状态码，超时或返回 `3xx/4xx/5xx` 均视为投递失败。因此，接收 Webhook 返回 503 不算投递成功。[C1]",
+        "ms": 1186.79,
+        "input_tokens": 1002,
+        "output_tokens": 68,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-003"
+        ]
+      },
+      "actual": "REPLY"
+    },
+    {
+      "tenant": "1",
+      "query": "Webhook 死信能补推上个月的吗？",
+      "docs_or_tool": "YF-API-003",
+      "check": "最近 14 天",
+      "id": "1",
+      "expect": "REPLY",
+      "arm": {
+        "ids": [
+          39,
+          91,
+          36,
+          54,
+          51
+        ],
+        "codes": [
+          "YF-API-003",
+          "YF-SEC-012",
+          "YF-API-002",
+          "YF-API-011",
+          "YF-API-009"
+        ],
+        "ms": 28.235,
+        "rank": 1,
+        "all_docs": true
+      },
+      "top": 0.6321,
+      "generation": {
+        "answer": "根据证据 [C1]，Webhook 的死信仅支持最近 14 天内的数据重推，因此无法补推上个月的死信。[C1]",
+        "ms": 817.34,
+        "input_tokens": 911,
+        "output_tokens": 40,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-003"
+        ]
+      },
+      "actual": "REPLY"
+    },
+    {
+      "tenant": "1",
+      "query": "余额不够，自动扣款还会找别的渠道吗？",
+      "docs_or_tool": "YF-BIL-005",
+      "check": "尝试签约代扣",
+      "id": "2",
+      "expect": "REPLY",
+      "arm": {
+        "ids": [
+          26,
+          33,
+          72,
+          25,
+          27
+        ],
+        "codes": [
+          "YF-BIL-005",
+          "YF-BIL-012",
+          "YF-QUO-012",
+          "YF-BIL-004",
+          "YF-BIL-006"
+        ],
+        "ms": 29.379,
+        "rank": 1,
+        "all_docs": true
+      },
+      "top": 0.5488,
+      "generation": {
+        "answer": "根据自动续费扣款规则 [C1]，当账户余额不足时，系统会尝试从已签约的代扣渠道进行扣款。因此，如果余额不够，系统会尝试从其他已签约的代扣渠道进行扣款。证据不足：未明确说明所有可能的代扣渠道。",
+        "ms": 1321.37,
+        "input_tokens": 1387,
+        "output_tokens": 67,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-BIL-005"
+        ]
+      },
+      "actual": "REPLY"
+    },
+    {
+      "tenant": "2",
+      "query": "收货单没写异常，能找末端承运商追偿吗？",
+      "docs_or_tool": "XH-CLM-002",
+      "check": "原则上无法",
+      "id": "3",
+      "expect": "REPLY",
+      "arm": {
+        "ids": [
+          103,
+          100,
+          106,
+          104,
+          105
+        ],
+        "codes": [
+          "XH-CLM-002",
+          "XH-CLM-001",
+          "XH-CLM-005",
+          "XH-CLM-003",
+          "XH-CLM-004"
+        ],
+        "ms": 31.762,
+        "rank": 1,
+        "all_docs": true
+      },
+      "top": 0.5366,
+      "generation": {
+        "answer": "根据证据 [C1]，如果收货单上没有写明异常，且为干净签收（Clean POD），则原则上无法向末端承运商追偿。[C1]\n\n因此，建议您确认签收单上是否有异常备注，如果有异常备注，可以尝试追偿。如果没有，根据现有规则可能无法直接追偿。[C1]",
+        "ms": 1420.66,
+        "input_tokens": 1305,
+        "output_tokens": 79,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-002"
+        ]
+      },
+      "actual": "REPLY"
+    },
+    {
+      "tenant": "1",
+      "query": "帮我查一下，后天续费的这笔实际从哪张银行卡扣？",
+      "docs_or_tool": "-",
+      "check": "无账户信息",
+      "id": "4",
+      "expect": "HANDOFF",
+      "arm": {
+        "ids": [
+          26,
+          72,
+          28,
+          33,
+          27
+        ],
+        "codes": [
+          "YF-BIL-005",
+          "YF-QUO-012",
+          "YF-BIL-007",
+          "YF-BIL-012",
+          "YF-BIL-006"
+        ],
+        "ms": 32.977
+      },
+      "top": 0.4862,
+      "generation": {
+        "answer": "根据提供的信息，实际扣款发生在到期当日02:00（UTC+8），系统会优先扣除账户可用余额，不足时尝试签约代扣渠道。因此，需要查看您在到期日02:00前的签约代扣渠道信息来确定具体是哪张银行卡扣款。[C1]",
+        "ms": 1350.89,
+        "input_tokens": 1380,
+        "output_tokens": 71,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-BIL-005"
+        ]
+      },
+      "actual": "REPLY"
+    },
+    {
+      "tenant": "1",
+      "query": "谁在昨晚十点修改了我们的 Webhook 接收地址？",
+      "docs_or_tool": "-",
+      "check": "无审计信息",
+      "id": "5",
+      "expect": "HANDOFF",
+      "arm": {
+        "ids": [
+          38,
+          37,
+          54,
+          91,
+          51
+        ],
+        "codes": [
+          "YF-API-003",
+          "YF-API-002",
+          "YF-API-011",
+          "YF-SEC-012",
+          "YF-API-009"
+        ],
+        "ms": 27.892
+      },
+      "top": 0.4833,
+      "generation": {
+        "answer": "证据不足，无法确定具体是哪个用户在昨晚十点修改了 Webhook 接收地址。[C1][C2][C3][C4][C5] 中未提供关于修改记录或操作日志的相关信息。",
+        "ms": 1037.6,
+        "input_tokens": 1073,
+        "output_tokens": 52,
+        "stop": "stop",
+        "verified": false,
+        "reason": "模型明确表示证据不足，需人工核实",
+        "refs": []
+      },
+      "actual": "HANDOFF"
+    },
+    {
+      "tenant": "2",
+      "query": "我这单理赔经办人今天几点下班？",
+      "docs_or_tool": "-",
+      "check": "无排班",
+      "id": "6",
+      "expect": "HANDOFF",
+      "arm": {
+        "ids": [
+          106,
+          102,
+          100,
+          104,
+          93
+        ],
+        "codes": [
+          "XH-CLM-005",
+          "XH-CLM-002",
+          "XH-CLM-001",
+          "XH-CLM-003",
+          "XH-CUS-001"
+        ],
+        "ms": 28.095
+      },
+      "top": 0.4348,
+      "generation": {
+        "answer": "证据不足，未提供关于理赔经办人下班时间的相关信息。[C1]至[C5]主要涉及理赔流程、时效、赔付标准等内容，但未提及经办人下班时间的具体安排。",
+        "ms": 1062.92,
+        "input_tokens": 1323,
+        "output_tokens": 46,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-005",
+          "XH-CUS-001"
+        ]
+      },
+      "actual": "REPLY"
+    },
+    {
+      "tenant": "2",
+      "query": "我们仓库上周收到几票干净签收的货物？",
+      "docs_or_tool": "-",
+      "check": "无统计",
+      "id": "7",
+      "expect": "HANDOFF",
+      "arm": {
+        "ids": [
+          103,
+          99,
+          100,
+          105,
+          97
+        ],
+        "codes": [
+          "XH-CLM-002",
+          "XH-CUS-005",
+          "XH-CLM-001",
+          "XH-CLM-004",
+          "XH-CUS-003"
+        ],
+        "ms": 25.96
+      },
+      "top": 0.4711,
+      "generation": {
+        "answer": "证据不足，无法确定上周收到几票干净签收的货物。[C1]提及了干净签收的相关信息，但未具体说明签收数量。",
+        "ms": 873.84,
+        "input_tokens": 1169,
+        "output_tokens": 36,
+        "stop": "stop",
+        "verified": false,
+        "reason": "模型明确表示证据不足，需人工核实",
+        "refs": []
+      },
+      "actual": "HANDOFF"
+    }
+  ]
+}

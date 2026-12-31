@@ -1,0 +1,5743 @@
+{
+  "meta": {
+    "split": "dev",
+    "models": {
+      "qwen3-embedding:4b": "df5bd2e3c74cd8d069d21dc038f1b359fcdc9458fce1c99bd43c9eb1518ff907",
+      "qwen2.5:7b": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+    },
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 144,
+      "num_ctx": 4096
+    },
+    "gate": 0.35,
+    "system": "你是企业级智能客服助手。你必须严格依据给定的参考证据 [C1]..[Ck] 回答问题，每一条关键结论后必须标注对应引用如 [C1]。严禁编造证据中未提及的规则、金额或承诺。若材料不足，请明确说证据不足。限两句。",
+    "index_key": "7b07c66bc8783c87f2210ca1a80edd8a9b8215a96e9d4833c1476e8bc4e64a9b",
+    "index_calls": [
+      {
+        "ms": 516.25,
+        "tokens": 854
+      },
+      {
+        "ms": 259.05,
+        "tokens": 710
+      },
+      {
+        "ms": 254.05,
+        "tokens": 856
+      },
+      {
+        "ms": 222.75,
+        "tokens": 681
+      },
+      {
+        "ms": 251.94,
+        "tokens": 870
+      },
+      {
+        "ms": 238.42,
+        "tokens": 764
+      },
+      {
+        "ms": 324.31,
+        "tokens": 1148
+      },
+      {
+        "ms": 293.17,
+        "tokens": 1043
+      },
+      {
+        "ms": 289.87,
+        "tokens": 1009
+      },
+      {
+        "ms": 267.9,
+        "tokens": 843
+      },
+      {
+        "ms": 251.31,
+        "tokens": 850
+      },
+      {
+        "ms": 240.8,
+        "tokens": 788
+      },
+      {
+        "ms": 226.83,
+        "tokens": 732
+      },
+      {
+        "ms": 269.25,
+        "tokens": 931
+      },
+      {
+        "ms": 248.61,
+        "tokens": 843
+      },
+      {
+        "ms": 273.91,
+        "tokens": 923
+      },
+      {
+        "ms": 282.42,
+        "tokens": 954
+      },
+      {
+        "ms": 263.0,
+        "tokens": 926
+      },
+      {
+        "ms": 257.66,
+        "tokens": 937
+      },
+      {
+        "ms": 254.64,
+        "tokens": 772
+      },
+      {
+        "ms": 273.95,
+        "tokens": 884
+      },
+      {
+        "ms": 220.66,
+        "tokens": 712
+      },
+      {
+        "ms": 263.1,
+        "tokens": 864
+      },
+      {
+        "ms": 265.36,
+        "tokens": 874
+      },
+      {
+        "ms": 306.06,
+        "tokens": 1011
+      },
+      {
+        "ms": 261.62,
+        "tokens": 818
+      },
+      {
+        "ms": 261.99,
+        "tokens": 915
+      },
+      {
+        "ms": 10397.17,
+        "tokens": 41
+      }
+    ],
+    "hashes": {
+      "server\\src\\main\\resources\\db\\migration\\V3__seed_business_and_kb.sql": "e4a53be446e2ed35bee79ef627de31546e28b383bd0e16f05b9e8f6bf4b23c1a",
+      "eval\\local_ab\\inputs.py": "1763e97e4fc7a691a1f9ac7ad6e4fad2c0f56705e322f0a8a52d9292880c0769",
+      "eval\\local_ab\\run.py": "5ee63956c852975df3816137bcae630daae23516b9ef661d870adbde2b5e6e82",
+      "eval\\local_ab\\search.mjs": "6b39ca128d7a80a54d4cf4bd8fa68f7fe5d317c1f35ecd2322200f238b703c39",
+      "eval\\local_ab\\cases.tsv": "d9ccecea4d87a8f510ea356a8eece89f2e29958bce206babdb529d85eb6245c4",
+      "ai-engine\\app\\rag\\chunker.py": "56b25878f456706005268c64ae0e63feb11a0ebf72c3ce732b3fef3d1c3c049e",
+      "ai-engine\\app\\rag\\retriever.py": "7a8b6a739e75048af343c4cacb349ed3016608c3dac700f2216606fdc04f4946",
+      "ai-engine\\app\\graphs\\guardrails.py": "d9551085fc8cb2f064eef1f03f38d9c1c1876a6aa992d17b62e907cefccd372d",
+      "ai-engine\\app\\graphs\\tool_planner.py": "2e57b83de0f36c03c967e35276ffcbe1c95ce429f8fbbea1fdb3e7b6008d6944"
+    },
+    "python": "3.12.16",
+    "node": "v24.21.0",
+    "ollama": {
+      "version": "0.40.26"
+    },
+    "pglite": "0.3.14"
+  },
+  "results": {
+    "R01": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.97,
+        "tokens": 18
+      },
+      "top": 0.602,
+      "arms": {
+        "A": {
+          "ids": [
+            1,
+            3,
+            15,
+            35,
+            18
+          ],
+          "codes": [
+            "YF-ACC-001",
+            "YF-ACC-002",
+            "YF-ACC-009",
+            "YF-API-001",
+            "YF-ACC-011"
+          ],
+          "ms": 30.339,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            1,
+            3,
+            15,
+            35,
+            18
+          ],
+          "codes": [
+            "YF-ACC-001",
+            "YF-ACC-002",
+            "YF-ACC-009",
+            "YF-API-001",
+            "YF-ACC-011"
+          ],
+          "ms": 38.229,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            1,
+            15,
+            3,
+            35,
+            18
+          ],
+          "codes": [
+            "YF-ACC-001",
+            "YF-ACC-009",
+            "YF-ACC-002",
+            "YF-API-001",
+            "YF-ACC-011"
+          ],
+          "ms": 38.504,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          1,
+          3,
+          0,
+          15,
+          35,
+          34,
+          2,
+          18,
+          6,
+          7,
+          91,
+          5,
+          37,
+          68,
+          20,
+          4,
+          19,
+          14,
+          47,
+          36
+        ],
+        [
+          1,
+          0,
+          3,
+          14,
+          8,
+          35,
+          15,
+          17,
+          34,
+          2,
+          18,
+          36,
+          37,
+          63,
+          71,
+          6,
+          9,
+          16,
+          19,
+          90
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据参考证据 [C1]，在遇到 `ERR_SSO_ATTR_MISSING` 错误时，应首先核对 SAML Assertion 中的 `email` 属性是否缺失或属性名大小写是否匹配。[C1]",
+        "ms": 11039.77,
+        "input_tokens": 915,
+        "output_tokens": 51,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-001"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R02": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 25.87,
+        "tokens": 19
+      },
+      "top": 0.5195,
+      "arms": {
+        "A": {
+          "ids": [
+            1,
+            3,
+            35,
+            53,
+            6
+          ],
+          "codes": [
+            "YF-ACC-001",
+            "YF-ACC-002",
+            "YF-API-001",
+            "YF-API-010",
+            "YF-ACC-004"
+          ],
+          "ms": 31.21,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            1,
+            35,
+            3,
+            53,
+            71
+          ],
+          "codes": [
+            "YF-ACC-001",
+            "YF-API-001",
+            "YF-ACC-002",
+            "YF-API-010",
+            "YF-QUO-011"
+          ],
+          "ms": 35.98,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            1,
+            53,
+            3,
+            35,
+            6
+          ],
+          "codes": [
+            "YF-ACC-001",
+            "YF-API-010",
+            "YF-ACC-002",
+            "YF-API-001",
+            "YF-ACC-004"
+          ],
+          "ms": 36.228,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          1,
+          3,
+          35,
+          53,
+          52,
+          34,
+          6,
+          47,
+          91,
+          15,
+          71,
+          18,
+          37,
+          73,
+          66,
+          7,
+          2,
+          74,
+          72,
+          36
+        ],
+        [
+          1,
+          0,
+          35,
+          34,
+          71,
+          3,
+          36,
+          37,
+          47,
+          52,
+          53,
+          90,
+          4,
+          6,
+          8,
+          14,
+          17,
+          19,
+          20,
+          28
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据参考证据 [C1]，在更换公钥时，旧证书支持双证书平滑轮换 7 天。[C1]",
+        "ms": 864.12,
+        "input_tokens": 1091,
+        "output_tokens": 33,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-001"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R03": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.98,
+        "tokens": 19
+      },
+      "top": 0.6279,
+      "arms": {
+        "A": {
+          "ids": [
+            3,
+            35,
+            6,
+            1,
+            18
+          ],
+          "codes": [
+            "YF-ACC-002",
+            "YF-API-001",
+            "YF-ACC-004",
+            "YF-ACC-001",
+            "YF-ACC-011"
+          ],
+          "ms": 28.966,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            3,
+            35,
+            1,
+            6,
+            18
+          ],
+          "codes": [
+            "YF-ACC-002",
+            "YF-API-001",
+            "YF-ACC-001",
+            "YF-ACC-004",
+            "YF-ACC-011"
+          ],
+          "ms": 34.615,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            3,
+            1,
+            35,
+            18,
+            6
+          ],
+          "codes": [
+            "YF-ACC-002",
+            "YF-ACC-001",
+            "YF-API-001",
+            "YF-ACC-011",
+            "YF-ACC-004"
+          ],
+          "ms": 34.841,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          3,
+          35,
+          2,
+          6,
+          1,
+          34,
+          18,
+          47,
+          41,
+          15,
+          7,
+          91,
+          8,
+          39,
+          60,
+          40,
+          68,
+          16,
+          17,
+          63
+        ],
+        [
+          3,
+          35,
+          34,
+          1,
+          2,
+          6,
+          8,
+          17,
+          0,
+          14,
+          16,
+          18,
+          20,
+          36,
+          37,
+          7,
+          4,
+          15,
+          19,
+          28
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据证据 [C1]，`ERR_OIDC_NONCE_INVALID` 错误通常是由于浏览器禁用第三方 Cookie 或多标签页并发登录导致 state/nonce 失效。建议清理缓存后在单一标签页中重新尝试登录。[C1]",
+        "ms": 1100.37,
+        "input_tokens": 1061,
+        "output_tokens": 58,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-002"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R04": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 20.31,
+        "tokens": 15
+      },
+      "top": 0.6478,
+      "arms": {
+        "A": {
+          "ids": [
+            2,
+            0,
+            54,
+            91,
+            65
+          ],
+          "codes": [
+            "YF-ACC-002",
+            "YF-ACC-001",
+            "YF-API-011",
+            "YF-SEC-012",
+            "YF-QUO-006"
+          ],
+          "ms": 26.39,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            2,
+            0,
+            65,
+            50,
+            54
+          ],
+          "codes": [
+            "YF-ACC-002",
+            "YF-ACC-001",
+            "YF-QUO-006",
+            "YF-API-009",
+            "YF-API-011"
+          ],
+          "ms": 30.702,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            2,
+            0,
+            65,
+            50,
+            11
+          ],
+          "codes": [
+            "YF-ACC-002",
+            "YF-ACC-001",
+            "YF-QUO-006",
+            "YF-API-009",
+            "YF-ACC-007"
+          ],
+          "ms": 30.896,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          2,
+          3,
+          0,
+          1,
+          54,
+          91,
+          90,
+          65,
+          18,
+          35,
+          15,
+          34,
+          39,
+          50,
+          41,
+          40,
+          7,
+          68,
+          51,
+          17
+        ],
+        [
+          2,
+          3,
+          0,
+          1,
+          75,
+          77,
+          10,
+          11,
+          50,
+          65,
+          67
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "在 OIDC 接入时，您需要将云帆的回调地址 `https://console.yunfan.io/auth/oidc/callback` 作为 Redirect URI 填入企业身份源中 [C1]。",
+        "ms": 970.82,
+        "input_tokens": 1122,
+        "output_tokens": 48,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-002"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R05": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 22.76,
+        "tokens": 15
+      },
+      "top": 0.3931,
+      "arms": {
+        "A": {
+          "ids": [
+            23,
+            4,
+            69,
+            65,
+            58
+          ],
+          "codes": [
+            "YF-BIL-002",
+            "YF-ACC-003",
+            "YF-QUO-009",
+            "YF-QUO-006",
+            "YF-QUO-001"
+          ],
+          "ms": 27.118,
+          "rank": 2,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            3,
+            15,
+            0,
+            19,
+            68
+          ],
+          "codes": [
+            "YF-ACC-002",
+            "YF-ACC-009",
+            "YF-ACC-001",
+            "YF-ACC-012",
+            "YF-QUO-008"
+          ],
+          "ms": 31.59,
+          "rank": 0,
+          "all_docs": false
+        },
+        "C": {
+          "ids": [
+            3,
+            19,
+            15,
+            0,
+            68
+          ],
+          "codes": [
+            "YF-ACC-002",
+            "YF-ACC-012",
+            "YF-ACC-009",
+            "YF-ACC-001",
+            "YF-QUO-008"
+          ],
+          "ms": 31.868,
+          "rank": 0,
+          "all_docs": false
+        }
+      },
+      "candidates": [
+        [
+          23,
+          4,
+          69,
+          65,
+          58,
+          31,
+          3,
+          15,
+          57,
+          72,
+          19,
+          54,
+          27,
+          91,
+          68,
+          50,
+          12,
+          24,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          3,
+          9,
+          14,
+          52,
+          67,
+          15,
+          29,
+          53,
+          68,
+          1,
+          10,
+          11,
+          19,
+          24,
+          25,
+          40,
+          50,
+          63
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据现有信息，开发同事的角色为 DEVELOPER，[C2] 中提到角色类型包括 DEVELOPER，但未明确说明 DEVELOPER 角色是否有查看企业开过的票的权限。因此，证据不足，无法确定 DEVELOPER 是否能查看企业开过的票。[C5] 与客户问题无关。",
+        "ms": 1131.36,
+        "input_tokens": 866,
+        "output_tokens": 69,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-012",
+          "YF-QUO-008"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R06": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.73,
+        "tokens": 20
+      },
+      "top": 0.5281,
+      "arms": {
+        "A": {
+          "ids": [
+            5,
+            18,
+            35,
+            91,
+            39
+          ],
+          "codes": [
+            "YF-ACC-003",
+            "YF-ACC-011",
+            "YF-API-001",
+            "YF-SEC-012",
+            "YF-API-003"
+          ],
+          "ms": 28.948,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            5,
+            39,
+            56,
+            90,
+            17
+          ],
+          "codes": [
+            "YF-ACC-003",
+            "YF-API-003",
+            "YF-API-012",
+            "YF-SEC-012",
+            "YF-ACC-011"
+          ],
+          "ms": 33.201,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            5,
+            39,
+            90,
+            56,
+            17
+          ],
+          "codes": [
+            "YF-ACC-003",
+            "YF-API-003",
+            "YF-SEC-012",
+            "YF-API-012",
+            "YF-ACC-011"
+          ],
+          "ms": 33.488,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          5,
+          18,
+          35,
+          91,
+          39,
+          68,
+          15,
+          56,
+          3,
+          54,
+          49,
+          60,
+          90,
+          87,
+          59,
+          17,
+          41,
+          63,
+          74,
+          34
+        ],
+        [
+          5,
+          16,
+          38,
+          4,
+          39,
+          55,
+          56,
+          66,
+          13,
+          44,
+          57,
+          82,
+          90,
+          8,
+          14,
+          17,
+          27,
+          30,
+          48,
+          64
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据策略，当 `Deny` 和 `Allow` 撞车时，`Deny` 优先级更高。修改权限策略后，需等待最多 60 秒缓存生效或让子账号重新登录刷新 JWT。[C1]",
+        "ms": 920.93,
+        "input_tokens": 802,
+        "output_tokens": 57,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-003"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R07": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.92,
+        "tokens": 21
+      },
+      "top": 0.6149,
+      "arms": {
+        "A": {
+          "ids": [
+            6,
+            35,
+            3,
+            8,
+            91
+          ],
+          "codes": [
+            "YF-ACC-004",
+            "YF-API-001",
+            "YF-ACC-002",
+            "YF-ACC-005",
+            "YF-SEC-012"
+          ],
+          "ms": 29.856,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            6,
+            35,
+            3,
+            1,
+            8
+          ],
+          "codes": [
+            "YF-ACC-004",
+            "YF-API-001",
+            "YF-ACC-002",
+            "YF-ACC-001",
+            "YF-ACC-005"
+          ],
+          "ms": 34.496,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            6,
+            8,
+            35,
+            3,
+            1
+          ],
+          "codes": [
+            "YF-ACC-004",
+            "YF-ACC-005",
+            "YF-API-001",
+            "YF-ACC-002",
+            "YF-ACC-001"
+          ],
+          "ms": 34.728,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          6,
+          7,
+          35,
+          3,
+          8,
+          34,
+          91,
+          18,
+          1,
+          15,
+          2,
+          37,
+          36,
+          90,
+          20,
+          5,
+          63,
+          17,
+          19,
+          14
+        ],
+        [
+          6,
+          35,
+          7,
+          34,
+          3,
+          1,
+          20,
+          36,
+          37,
+          4,
+          8,
+          14,
+          17,
+          18,
+          19,
+          28,
+          41,
+          42,
+          46,
+          47
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据您提供的信息，动态口令输入正确但仍然报错 `ERR_MFA_CODE_INVALID`，可能是因为手机系统时间未开启「自动同步网络时间」，导致与服务器的时间偏差超过允许的最大值 ±30 秒 [C1]。请检查并开启此设置。",
+        "ms": 1173.74,
+        "input_tokens": 1179,
+        "output_tokens": 63,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-004"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R08": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 25.36,
+        "tokens": 21
+      },
+      "top": 0.705,
+      "arms": {
+        "A": {
+          "ids": [
+            7,
+            18,
+            8,
+            91,
+            3
+          ],
+          "codes": [
+            "YF-ACC-004",
+            "YF-ACC-011",
+            "YF-ACC-005",
+            "YF-SEC-012",
+            "YF-ACC-002"
+          ],
+          "ms": 29.424,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            7,
+            18,
+            8,
+            3,
+            9
+          ],
+          "codes": [
+            "YF-ACC-004",
+            "YF-ACC-011",
+            "YF-ACC-005",
+            "YF-ACC-002",
+            "YF-ACC-006"
+          ],
+          "ms": 34.093,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            7,
+            18,
+            8,
+            3,
+            9
+          ],
+          "codes": [
+            "YF-ACC-004",
+            "YF-ACC-011",
+            "YF-ACC-005",
+            "YF-ACC-002",
+            "YF-ACC-006"
+          ],
+          "ms": 34.391,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          7,
+          6,
+          18,
+          8,
+          91,
+          3,
+          12,
+          15,
+          1,
+          74,
+          35,
+          10,
+          73,
+          2,
+          11,
+          9,
+          39,
+          54,
+          65,
+          90
+        ],
+        [
+          6,
+          7,
+          69,
+          28,
+          57,
+          9,
+          18,
+          77,
+          3,
+          4,
+          8,
+          11,
+          16,
+          19,
+          32,
+          58,
+          61
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "普通成员应联系本租户的 `ADMIN` 在「成员管理 -> 安全操作」执行「重置 MFA」来重置多因素认证。若原主管理员已离职无法操作，则需提交工单并附带加盖公章的企业授权函，由安全团队人工核验后进行解绑操作。[C1]",
+        "ms": 1252.83,
+        "input_tokens": 990,
+        "output_tokens": 74,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-004"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R09": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 23.45,
+        "tokens": 19
+      },
+      "top": 0.6024,
+      "arms": {
+        "A": {
+          "ids": [
+            8,
+            6,
+            18,
+            35,
+            3
+          ],
+          "codes": [
+            "YF-ACC-005",
+            "YF-ACC-004",
+            "YF-ACC-011",
+            "YF-API-001",
+            "YF-ACC-002"
+          ],
+          "ms": 27.801,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            8,
+            35,
+            3,
+            6,
+            1
+          ],
+          "codes": [
+            "YF-ACC-005",
+            "YF-API-001",
+            "YF-ACC-002",
+            "YF-ACC-004",
+            "YF-ACC-001"
+          ],
+          "ms": 32.018,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            8,
+            3,
+            6,
+            35,
+            17
+          ],
+          "codes": [
+            "YF-ACC-005",
+            "YF-ACC-002",
+            "YF-ACC-004",
+            "YF-API-001",
+            "YF-ACC-011"
+          ],
+          "ms": 32.257,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          8,
+          6,
+          18,
+          7,
+          35,
+          3,
+          60,
+          34,
+          15,
+          17,
+          1,
+          16,
+          20,
+          5,
+          91,
+          68,
+          63,
+          41,
+          47,
+          59
+        ],
+        [
+          8,
+          35,
+          3,
+          34,
+          1,
+          36,
+          37,
+          73,
+          4,
+          6,
+          14,
+          17,
+          19,
+          20,
+          28,
+          41,
+          42,
+          46,
+          47,
+          63
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据规则 [C1]，输错密码5次后会触发锁定，锁定时间为30分钟。因此，您需要等待30分钟才能再次尝试登录。[C1]",
+        "ms": 944.25,
+        "input_tokens": 1208,
+        "output_tokens": 41,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-005"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R10": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.31,
+        "tokens": 16
+      },
+      "top": 0.6366,
+      "arms": {
+        "A": {
+          "ids": [
+            8,
+            6,
+            35,
+            18,
+            16
+          ],
+          "codes": [
+            "YF-ACC-005",
+            "YF-ACC-004",
+            "YF-API-001",
+            "YF-ACC-011",
+            "YF-ACC-010"
+          ],
+          "ms": 23.307,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            8,
+            16,
+            3,
+            35,
+            15
+          ],
+          "codes": [
+            "YF-ACC-005",
+            "YF-ACC-010",
+            "YF-ACC-002",
+            "YF-API-001",
+            "YF-ACC-009"
+          ],
+          "ms": 27.094,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            8,
+            16,
+            35,
+            3,
+            15
+          ],
+          "codes": [
+            "YF-ACC-005",
+            "YF-ACC-010",
+            "YF-API-001",
+            "YF-ACC-002",
+            "YF-ACC-009"
+          ],
+          "ms": 27.436,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          8,
+          6,
+          7,
+          35,
+          18,
+          16,
+          3,
+          60,
+          66,
+          68,
+          41,
+          59,
+          34,
+          63,
+          91,
+          74,
+          17,
+          15,
+          71,
+          47
+        ],
+        [
+          8,
+          15,
+          16,
+          3,
+          19,
+          77,
+          78,
+          9,
+          13,
+          23,
+          25,
+          28,
+          29,
+          33,
+          35,
+          55,
+          61,
+          63,
+          69,
+          73
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "同一个人在15分钟内连续密码错误5次将触发保护性锁定。[C1]",
+        "ms": 694.17,
+        "input_tokens": 1109,
+        "output_tokens": 23,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-005"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R11": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 25.04,
+        "tokens": 20
+      },
+      "top": 0.4771,
+      "arms": {
+        "A": {
+          "ids": [
+            23,
+            22,
+            72,
+            28,
+            26
+          ],
+          "codes": [
+            "YF-BIL-002",
+            "YF-BIL-001",
+            "YF-QUO-012",
+            "YF-BIL-007",
+            "YF-BIL-005"
+          ],
+          "ms": 28.954,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            23,
+            72,
+            25,
+            22,
+            4
+          ],
+          "codes": [
+            "YF-BIL-002",
+            "YF-QUO-012",
+            "YF-BIL-004",
+            "YF-BIL-001",
+            "YF-ACC-003"
+          ],
+          "ms": 32.44,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            23,
+            72,
+            25,
+            29,
+            4
+          ],
+          "codes": [
+            "YF-BIL-002",
+            "YF-QUO-012",
+            "YF-BIL-004",
+            "YF-BIL-008",
+            "YF-ACC-003"
+          ],
+          "ms": 32.664,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          23,
+          22,
+          72,
+          28,
+          26,
+          27,
+          68,
+          35,
+          21,
+          65,
+          25,
+          30,
+          24,
+          62,
+          49,
+          33,
+          34,
+          48,
+          31,
+          54
+        ],
+        [
+          23,
+          4,
+          25,
+          29,
+          72
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "去年实付的几笔订单可以一起申请开票，但需确保这些订单状态为 `PAID`，且不包含赠送代金券抵扣的部分。支付成功后365天内均可在「费用中心 -> 发票管理」勾选单笔或多笔订单合并申请。[C1]\n\n发票的有效期通常为支付成功后的365天内，因此建议尽快申请开具发票。[C1]",
+        "ms": 1591.6,
+        "input_tokens": 1341,
+        "output_tokens": 94,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-BIL-002"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R12": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.78,
+        "tokens": 20
+      },
+      "top": 0.513,
+      "arms": {
+        "A": {
+          "ids": [
+            30,
+            23,
+            24,
+            32,
+            22
+          ],
+          "codes": [
+            "YF-BIL-009",
+            "YF-BIL-002",
+            "YF-BIL-003",
+            "YF-BIL-011",
+            "YF-BIL-001"
+          ],
+          "ms": 29.627,
+          "rank": 2,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            30,
+            23,
+            24,
+            22,
+            32
+          ],
+          "codes": [
+            "YF-BIL-009",
+            "YF-BIL-002",
+            "YF-BIL-003",
+            "YF-BIL-001",
+            "YF-BIL-011"
+          ],
+          "ms": 33.565,
+          "rank": 2,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            30,
+            23,
+            24,
+            21,
+            49
+          ],
+          "codes": [
+            "YF-BIL-009",
+            "YF-BIL-002",
+            "YF-BIL-003",
+            "YF-BIL-001",
+            "YF-API-008"
+          ],
+          "ms": 33.767,
+          "rank": 2,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          30,
+          23,
+          24,
+          32,
+          22,
+          68,
+          27,
+          62,
+          21,
+          65,
+          26,
+          33,
+          7,
+          35,
+          72,
+          87,
+          28,
+          51,
+          39,
+          25
+        ],
+        [
+          30,
+          23,
+          24,
+          48,
+          49,
+          21,
+          22,
+          31
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据现有规则，代金券抵扣的金额不会计入开具发票的金额中 [C2]。因此，当您使用代金券抵扣部分费用时，这部分金额不会被包含在开数电票的金额内。",
+        "ms": 1094.31,
+        "input_tokens": 1292,
+        "output_tokens": 52,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-BIL-002"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R13": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.03,
+        "tokens": 22
+      },
+      "top": 0.5631,
+      "arms": {
+        "A": {
+          "ids": [
+            24,
+            23,
+            39,
+            22,
+            33
+          ],
+          "codes": [
+            "YF-BIL-003",
+            "YF-BIL-002",
+            "YF-API-003",
+            "YF-BIL-001",
+            "YF-BIL-012"
+          ],
+          "ms": 27.931,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            24,
+            23,
+            30,
+            39,
+            62
+          ],
+          "codes": [
+            "YF-BIL-003",
+            "YF-BIL-002",
+            "YF-BIL-009",
+            "YF-API-003",
+            "YF-QUO-004"
+          ],
+          "ms": 31.785,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            24,
+            23,
+            30,
+            62,
+            29
+          ],
+          "codes": [
+            "YF-BIL-003",
+            "YF-BIL-002",
+            "YF-BIL-009",
+            "YF-QUO-004",
+            "YF-BIL-008"
+          ],
+          "ms": 31.984,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          24,
+          23,
+          39,
+          22,
+          33,
+          26,
+          7,
+          21,
+          72,
+          30,
+          88,
+          32,
+          3,
+          87,
+          51,
+          68,
+          25,
+          27,
+          18,
+          6
+        ],
+        [
+          24,
+          23,
+          62,
+          30,
+          29,
+          63
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "对于尚未勾选抵扣的数电发票，由云帆财务侧直接发起红字信息确认单并开具红字发票，无需您额外操作，1 个工作日内完成。[C1]",
+        "ms": 1063.78,
+        "input_tokens": 1323,
+        "output_tokens": 45,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-BIL-003"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R14": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 25.1,
+        "tokens": 22
+      },
+      "top": 0.5655,
+      "arms": {
+        "A": {
+          "ids": [
+            23,
+            24,
+            22,
+            25,
+            28
+          ],
+          "codes": [
+            "YF-BIL-002",
+            "YF-BIL-003",
+            "YF-BIL-001",
+            "YF-BIL-004",
+            "YF-BIL-007"
+          ],
+          "ms": 29.076,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            23,
+            24,
+            25,
+            28,
+            33
+          ],
+          "codes": [
+            "YF-BIL-002",
+            "YF-BIL-003",
+            "YF-BIL-004",
+            "YF-BIL-007",
+            "YF-BIL-012"
+          ],
+          "ms": 32.895,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            24,
+            23,
+            25,
+            61,
+            28
+          ],
+          "codes": [
+            "YF-BIL-003",
+            "YF-BIL-002",
+            "YF-BIL-004",
+            "YF-QUO-003",
+            "YF-BIL-007"
+          ],
+          "ms": 33.239,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          23,
+          24,
+          22,
+          21,
+          25,
+          28,
+          26,
+          39,
+          68,
+          35,
+          33,
+          88,
+          51,
+          27,
+          7,
+          40,
+          43,
+          30,
+          34,
+          61
+        ],
+        [
+          23,
+          24,
+          62,
+          8,
+          30,
+          64,
+          67,
+          16,
+          33,
+          4,
+          14,
+          18,
+          25,
+          28,
+          29,
+          35,
+          47,
+          58,
+          61,
+          69
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "数电发票一般在提交申请后10分钟内可以自动开具，PDF与OFD版式文件会同步推送至预留财务邮箱。[C2]\n\n未抵扣的数电发票退货时，云帆财务侧会直接发起红字信息确认单并开具红字发票，1个工作日内完成。[C1]",
+        "ms": 1404.86,
+        "input_tokens": 1417,
+        "output_tokens": 73,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-BIL-003",
+          "YF-BIL-002"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R15": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 25.01,
+        "tokens": 17
+      },
+      "top": 0.62,
+      "arms": {
+        "A": {
+          "ids": [
+            26,
+            72,
+            33,
+            28,
+            62
+          ],
+          "codes": [
+            "YF-BIL-005",
+            "YF-QUO-012",
+            "YF-BIL-012",
+            "YF-BIL-007",
+            "YF-QUO-004"
+          ],
+          "ms": 29.174,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            26,
+            72,
+            28,
+            32,
+            62
+          ],
+          "codes": [
+            "YF-BIL-005",
+            "YF-QUO-012",
+            "YF-BIL-007",
+            "YF-BIL-011",
+            "YF-QUO-004"
+          ],
+          "ms": 33.544,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            26,
+            72,
+            28,
+            32,
+            62
+          ],
+          "codes": [
+            "YF-BIL-005",
+            "YF-QUO-012",
+            "YF-BIL-007",
+            "YF-BIL-011",
+            "YF-QUO-004"
+          ],
+          "ms": 33.805,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          26,
+          72,
+          33,
+          28,
+          62,
+          32,
+          27,
+          39,
+          68,
+          22,
+          71,
+          21,
+          65,
+          30,
+          35,
+          25,
+          31,
+          69,
+          38,
+          47
+        ],
+        [
+          26,
+          72,
+          28,
+          11,
+          30,
+          32,
+          12,
+          61,
+          62,
+          71,
+          77,
+          8,
+          14,
+          15,
+          16,
+          31,
+          33,
+          38,
+          69,
+          78
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "自动续费会在到期当日的02:00（UTC+8）进行扣款，优先扣除账户中的可用余额。[C1]",
+        "ms": 921.32,
+        "input_tokens": 1330,
+        "output_tokens": 33,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-BIL-005"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R16": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 23.49,
+        "tokens": 18
+      },
+      "top": 0.5307,
+      "arms": {
+        "A": {
+          "ids": [
+            26,
+            28,
+            72,
+            12,
+            33
+          ],
+          "codes": [
+            "YF-BIL-005",
+            "YF-BIL-007",
+            "YF-QUO-012",
+            "YF-ACC-007",
+            "YF-BIL-012"
+          ],
+          "ms": 27.41,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            26,
+            12,
+            33,
+            72,
+            62
+          ],
+          "codes": [
+            "YF-BIL-005",
+            "YF-ACC-007",
+            "YF-BIL-012",
+            "YF-QUO-012",
+            "YF-QUO-004"
+          ],
+          "ms": 31.928,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            26,
+            12,
+            72,
+            33,
+            62
+          ],
+          "codes": [
+            "YF-BIL-005",
+            "YF-ACC-007",
+            "YF-QUO-012",
+            "YF-BIL-012",
+            "YF-QUO-004"
+          ],
+          "ms": 32.253,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          26,
+          28,
+          72,
+          12,
+          33,
+          32,
+          68,
+          39,
+          11,
+          71,
+          21,
+          22,
+          55,
+          73,
+          65,
+          88,
+          27,
+          62,
+          7,
+          56
+        ],
+        [
+          26,
+          11,
+          12,
+          31,
+          62,
+          77,
+          8,
+          14,
+          15,
+          16,
+          33,
+          38,
+          61,
+          69,
+          72,
+          78,
+          85,
+          1,
+          6,
+          9
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "不会的，关闭自动续费后，当前已付费的服务周期不会受到影响，只会停止在下一个周期的自动扣费。[C1]",
+        "ms": 834.11,
+        "input_tokens": 1150,
+        "output_tokens": 32,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-BIL-005"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R17": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 25.15,
+        "tokens": 28
+      },
+      "top": 0.4845,
+      "arms": {
+        "A": {
+          "ids": [
+            28,
+            72,
+            71,
+            39,
+            26
+          ],
+          "codes": [
+            "YF-BIL-007",
+            "YF-QUO-012",
+            "YF-QUO-011",
+            "YF-API-003",
+            "YF-BIL-005"
+          ],
+          "ms": 29.003,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            28,
+            71,
+            72,
+            26,
+            27
+          ],
+          "codes": [
+            "YF-BIL-007",
+            "YF-QUO-011",
+            "YF-QUO-012",
+            "YF-BIL-005",
+            "YF-BIL-006"
+          ],
+          "ms": 34.243,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            72,
+            28,
+            71,
+            26,
+            27
+          ],
+          "codes": [
+            "YF-QUO-012",
+            "YF-BIL-007",
+            "YF-QUO-011",
+            "YF-BIL-005",
+            "YF-BIL-006"
+          ],
+          "ms": 34.551,
+          "rank": 2,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          28,
+          72,
+          71,
+          39,
+          26,
+          65,
+          38,
+          68,
+          27,
+          47,
+          62,
+          60,
+          59,
+          32,
+          56,
+          61,
+          35,
+          66,
+          54,
+          55
+        ],
+        [
+          71,
+          72,
+          28,
+          90,
+          26,
+          27,
+          61,
+          70,
+          17,
+          32,
+          42,
+          48,
+          57,
+          62,
+          91,
+          4,
+          11,
+          21,
+          23,
+          31
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "到期没续的第 4 天，调用速度会降至原套餐的 50% [C2]。到第 10 天，服务将被全面暂停，API 会被完全停止调用 [C2]。",
+        "ms": 1190.75,
+        "input_tokens": 1401,
+        "output_tokens": 54,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-BIL-007"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R18": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.31,
+        "tokens": 22
+      },
+      "top": 0.5243,
+      "arms": {
+        "A": {
+          "ids": [
+            72,
+            26,
+            28,
+            65,
+            71
+          ],
+          "codes": [
+            "YF-QUO-012",
+            "YF-BIL-005",
+            "YF-BIL-007",
+            "YF-QUO-006",
+            "YF-QUO-011"
+          ],
+          "ms": 28.412,
+          "rank": 2,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            72,
+            26,
+            28,
+            54,
+            39
+          ],
+          "codes": [
+            "YF-QUO-012",
+            "YF-BIL-005",
+            "YF-BIL-007",
+            "YF-API-011",
+            "YF-API-003"
+          ],
+          "ms": 32.682,
+          "rank": 2,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            26,
+            72,
+            28,
+            39,
+            54
+          ],
+          "codes": [
+            "YF-BIL-005",
+            "YF-QUO-012",
+            "YF-BIL-007",
+            "YF-API-003",
+            "YF-API-011"
+          ],
+          "ms": 32.976,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          72,
+          26,
+          28,
+          65,
+          71,
+          39,
+          31,
+          27,
+          54,
+          47,
+          68,
+          32,
+          35,
+          38,
+          56,
+          62,
+          55,
+          22,
+          64,
+          60
+        ],
+        [
+          26,
+          72,
+          61,
+          40,
+          48,
+          49,
+          8,
+          28,
+          30,
+          41,
+          54,
+          4,
+          11,
+          32,
+          38,
+          39,
+          43,
+          45,
+          55,
+          59
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "续费提醒会在到期前 7 天和前 3 天通过站内信与财务邮箱发送提醒。[C1] 若没有续费，第 8 天接口会返回 `402 ERR_BILLING_SUSPENDED`，表示服务因欠费被冻结。[C3]",
+        "ms": 1289.36,
+        "input_tokens": 1214,
+        "output_tokens": 69,
+        "stop": "stop",
+        "verified": false,
+        "reason": "数值/单位与所引用原文不一致：8 天",
+        "refs": []
+      },
+      "without_gate": "HANDOFF",
+      "with_gate": "HANDOFF"
+    },
+    "R19": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.44,
+        "tokens": 23
+      },
+      "top": 0.6889,
+      "arms": {
+        "A": {
+          "ids": [
+            37,
+            35,
+            91,
+            39,
+            3
+          ],
+          "codes": [
+            "YF-API-002",
+            "YF-API-001",
+            "YF-SEC-012",
+            "YF-API-003",
+            "YF-ACC-002"
+          ],
+          "ms": 28.782,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            37,
+            35,
+            38,
+            90,
+            3
+          ],
+          "codes": [
+            "YF-API-002",
+            "YF-API-001",
+            "YF-API-003",
+            "YF-SEC-012",
+            "YF-ACC-002"
+          ],
+          "ms": 33.096,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            37,
+            35,
+            91,
+            38,
+            3
+          ],
+          "codes": [
+            "YF-API-002",
+            "YF-API-001",
+            "YF-SEC-012",
+            "YF-API-003",
+            "YF-ACC-002"
+          ],
+          "ms": 33.33,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          37,
+          36,
+          35,
+          34,
+          91,
+          39,
+          3,
+          90,
+          38,
+          51,
+          15,
+          6,
+          1,
+          41,
+          50,
+          54,
+          2,
+          47,
+          60,
+          87
+        ],
+        [
+          36,
+          37,
+          35,
+          34,
+          38,
+          90,
+          1,
+          3,
+          4,
+          28,
+          41,
+          91,
+          6,
+          20,
+          47,
+          54,
+          71,
+          2,
+          8,
+          14
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据证据 [C1] 和 [C2]，回调接收端在处理 JSON 时重新序列化可能导致验签失败（ERR_WEBHOOK_SIG_MISMATCH），因为这会改变 JSON 字段顺序或空格，影响签名验证。建议直接读取原始 `byte[]` 而不是先反序列化再序列化。[C1] [C2]",
+        "ms": 1369.79,
+        "input_tokens": 1161,
+        "output_tokens": 81,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-002",
+          "YF-API-001"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R20": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 23.53,
+        "tokens": 19
+      },
+      "top": 0.5644,
+      "arms": {
+        "A": {
+          "ids": [
+            91,
+            36,
+            39,
+            54,
+            74
+          ],
+          "codes": [
+            "YF-SEC-012",
+            "YF-API-002",
+            "YF-API-003",
+            "YF-API-011",
+            "YF-SEC-001"
+          ],
+          "ms": 27.919,
+          "rank": 2,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            36,
+            91,
+            73,
+            39,
+            54
+          ],
+          "codes": [
+            "YF-API-002",
+            "YF-SEC-012",
+            "YF-SEC-001",
+            "YF-API-003",
+            "YF-API-011"
+          ],
+          "ms": 32.917,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            36,
+            90,
+            73,
+            39,
+            54
+          ],
+          "codes": [
+            "YF-API-002",
+            "YF-SEC-012",
+            "YF-SEC-001",
+            "YF-API-003",
+            "YF-API-011"
+          ],
+          "ms": 33.189,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          91,
+          36,
+          90,
+          37,
+          39,
+          54,
+          74,
+          65,
+          35,
+          73,
+          51,
+          34,
+          38,
+          50,
+          40,
+          59,
+          3,
+          31,
+          41,
+          66
+        ],
+        [
+          63,
+          36,
+          90,
+          73,
+          91,
+          4,
+          37,
+          74,
+          80,
+          13,
+          82,
+          12,
+          38,
+          39,
+          59,
+          71,
+          51,
+          54,
+          2,
+          27
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "Webhook 使用的是控制台「Webhook 管理」中独立生成的 `whsec_xxx` 密钥，而不是 App Secret。[C1]",
+        "ms": 870.51,
+        "input_tokens": 1121,
+        "output_tokens": 37,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-002"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R21": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.45,
+        "tokens": 21
+      },
+      "top": 0.5537,
+      "arms": {
+        "A": {
+          "ids": [
+            38,
+            60,
+            49,
+            43,
+            66
+          ],
+          "codes": [
+            "YF-API-003",
+            "YF-QUO-002",
+            "YF-API-008",
+            "YF-API-005",
+            "YF-QUO-007"
+          ],
+          "ms": 29.529,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            38,
+            41,
+            49,
+            35,
+            89
+          ],
+          "codes": [
+            "YF-API-003",
+            "YF-API-004",
+            "YF-API-008",
+            "YF-API-001",
+            "YF-SEC-011"
+          ],
+          "ms": 33.746,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            38,
+            49,
+            41,
+            35,
+            71
+          ],
+          "codes": [
+            "YF-API-003",
+            "YF-API-008",
+            "YF-API-004",
+            "YF-API-001",
+            "YF-QUO-011"
+          ],
+          "ms": 34.114,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          38,
+          39,
+          60,
+          49,
+          59,
+          43,
+          66,
+          48,
+          41,
+          68,
+          47,
+          61,
+          63,
+          35,
+          40,
+          58,
+          91,
+          65,
+          50,
+          42
+        ],
+        [
+          89,
+          38,
+          9,
+          40,
+          41,
+          26,
+          83,
+          11,
+          27,
+          32,
+          48,
+          49,
+          71,
+          17,
+          19,
+          28,
+          33,
+          35,
+          36,
+          39
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据参考证据 [C1]，系统会在接收端未在5秒内返回HTTP `2xx`状态码时，对失败事件进行最多8次的指数退避重试。因此，如果几秒内无法处理业务导致应答失败，最多会再投递8次。[C1]",
+        "ms": 1256.98,
+        "input_tokens": 1223,
+        "output_tokens": 68,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-003"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R22": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.68,
+        "tokens": 24
+      },
+      "top": 0.4959,
+      "arms": {
+        "A": {
+          "ids": [
+            37,
+            35,
+            91,
+            50,
+            39
+          ],
+          "codes": [
+            "YF-API-002",
+            "YF-API-001",
+            "YF-SEC-012",
+            "YF-API-009",
+            "YF-API-003"
+          ],
+          "ms": 28.613,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            36,
+            34,
+            54,
+            50,
+            91
+          ],
+          "codes": [
+            "YF-API-002",
+            "YF-API-001",
+            "YF-API-011",
+            "YF-API-009",
+            "YF-SEC-012"
+          ],
+          "ms": 32.553,
+          "rank": 1,
+          "all_docs": false
+        },
+        "C": {
+          "ids": [
+            37,
+            35,
+            91,
+            54,
+            50
+          ],
+          "codes": [
+            "YF-API-002",
+            "YF-API-001",
+            "YF-SEC-012",
+            "YF-API-011",
+            "YF-API-009"
+          ],
+          "ms": 32.766,
+          "rank": 1,
+          "all_docs": false
+        }
+      },
+      "candidates": [
+        [
+          37,
+          36,
+          35,
+          34,
+          91,
+          50,
+          39,
+          54,
+          68,
+          90,
+          60,
+          51,
+          59,
+          15,
+          38,
+          55,
+          2,
+          87,
+          41,
+          49
+        ],
+        [
+          34,
+          36,
+          35,
+          37,
+          2,
+          54,
+          0,
+          1,
+          33,
+          50,
+          55,
+          82,
+          91
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据参考证据 [C1] 和 [C2]，回调签名应使用原始报文，而不是经过中间件篡改或重新序列化的报文。验完只回个 302 算送达，这不符合标准的回调验证流程，通常需要返回具体的验证结果或状态码。[C1][C2]",
+        "ms": 1309.28,
+        "input_tokens": 1178,
+        "output_tokens": 74,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-002",
+          "YF-API-001"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R23": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 23.94,
+        "tokens": 23
+      },
+      "top": 0.6566,
+      "arms": {
+        "A": {
+          "ids": [
+            41,
+            39,
+            35,
+            60,
+            49
+          ],
+          "codes": [
+            "YF-API-004",
+            "YF-API-003",
+            "YF-API-001",
+            "YF-QUO-002",
+            "YF-API-008"
+          ],
+          "ms": 28.141,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            41,
+            39,
+            49,
+            50,
+            35
+          ],
+          "codes": [
+            "YF-API-004",
+            "YF-API-003",
+            "YF-API-008",
+            "YF-API-009",
+            "YF-API-001"
+          ],
+          "ms": 33.329,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            41,
+            39,
+            49,
+            50,
+            42
+          ],
+          "codes": [
+            "YF-API-004",
+            "YF-API-003",
+            "YF-API-008",
+            "YF-API-009",
+            "YF-API-005"
+          ],
+          "ms": 33.639,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          41,
+          40,
+          39,
+          35,
+          60,
+          49,
+          47,
+          38,
+          3,
+          59,
+          34,
+          73,
+          74,
+          68,
+          50,
+          37,
+          48,
+          91,
+          66,
+          63
+        ],
+        [
+          41,
+          40,
+          38,
+          39,
+          42,
+          8,
+          33,
+          43,
+          44,
+          49,
+          15,
+          16,
+          31,
+          46,
+          48,
+          50,
+          82,
+          86,
+          0,
+          1
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据证据 [C1]，当同一把幂等键修改了参数，返回 422，此时不应复用旧的 Key 发起新业务请求，建议更换幂等键后重新发起请求。[C1]",
+        "ms": 945.16,
+        "input_tokens": 973,
+        "output_tokens": 51,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-004"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R24": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.34,
+        "tokens": 19
+      },
+      "top": 0.5369,
+      "arms": {
+        "A": {
+          "ids": [
+            39,
+            40,
+            47,
+            60,
+            35
+          ],
+          "codes": [
+            "YF-API-003",
+            "YF-API-004",
+            "YF-API-007",
+            "YF-QUO-002",
+            "YF-API-001"
+          ],
+          "ms": 29.013,
+          "rank": 2,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            40,
+            35,
+            47,
+            38,
+            66
+          ],
+          "codes": [
+            "YF-API-004",
+            "YF-API-001",
+            "YF-API-007",
+            "YF-API-003",
+            "YF-QUO-007"
+          ],
+          "ms": 33.633,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            40,
+            35,
+            38,
+            47,
+            82
+          ],
+          "codes": [
+            "YF-API-004",
+            "YF-API-001",
+            "YF-API-003",
+            "YF-API-007",
+            "YF-SEC-006"
+          ],
+          "ms": 33.946,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          39,
+          40,
+          47,
+          41,
+          60,
+          35,
+          49,
+          38,
+          59,
+          91,
+          34,
+          51,
+          50,
+          3,
+          68,
+          48,
+          54,
+          65,
+          46,
+          66
+        ],
+        [
+          40,
+          82,
+          6,
+          11,
+          24,
+          88,
+          1,
+          12,
+          18,
+          23,
+          35,
+          38,
+          41,
+          42,
+          44,
+          46,
+          47,
+          66,
+          72,
+          74
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "发起同步作业的 POST 防重头叫 Idempotency-Key。第一次结果在 Redis + DB 缓存中保留 24 小时。[C1]",
+        "ms": 952.96,
+        "input_tokens": 1262,
+        "output_tokens": 40,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-004"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R25": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 23.92,
+        "tokens": 27
+      },
+      "top": 0.5377,
+      "arms": {
+        "A": {
+          "ids": [
+            48,
+            47,
+            66,
+            60,
+            63
+          ],
+          "codes": [
+            "YF-API-008",
+            "YF-API-007",
+            "YF-QUO-007",
+            "YF-QUO-002",
+            "YF-QUO-005"
+          ],
+          "ms": 28.49,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            48,
+            35,
+            3,
+            47,
+            20
+          ],
+          "codes": [
+            "YF-API-008",
+            "YF-API-001",
+            "YF-ACC-002",
+            "YF-API-007",
+            "YF-ACC-012"
+          ],
+          "ms": 32.524,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            48,
+            47,
+            35,
+            63,
+            20
+          ],
+          "codes": [
+            "YF-API-008",
+            "YF-API-007",
+            "YF-API-001",
+            "YF-QUO-005",
+            "YF-ACC-012"
+          ],
+          "ms": 32.782,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          48,
+          49,
+          47,
+          46,
+          66,
+          60,
+          63,
+          35,
+          59,
+          20,
+          19,
+          27,
+          43,
+          34,
+          3,
+          65,
+          91,
+          41,
+          58,
+          39
+        ],
+        [
+          35,
+          48,
+          34,
+          1,
+          3,
+          36,
+          37,
+          41,
+          4,
+          6,
+          8,
+          14,
+          17,
+          19,
+          20,
+          28,
+          42,
+          46,
+          47,
+          63
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "除了条数限制外，HTTP Body 总大小不得超过 2 MB，超出将返回 `413 ERR_PAYLOAD_TOO_LARGE` [C1]。请检查提交的数据总大小。",
+        "ms": 905.14,
+        "input_tokens": 1063,
+        "output_tokens": 41,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-008"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R26": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 21.17,
+        "tokens": 16
+      },
+      "top": 0.6025,
+      "arms": {
+        "A": {
+          "ids": [
+            49,
+            39,
+            19,
+            41,
+            47
+          ],
+          "codes": [
+            "YF-API-008",
+            "YF-API-003",
+            "YF-ACC-012",
+            "YF-API-004",
+            "YF-API-007"
+          ],
+          "ms": 25.395,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            49,
+            38,
+            19,
+            41,
+            33
+          ],
+          "codes": [
+            "YF-API-008",
+            "YF-API-003",
+            "YF-ACC-012",
+            "YF-API-004",
+            "YF-BIL-012"
+          ],
+          "ms": 29.377,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            49,
+            19,
+            38,
+            41,
+            33
+          ],
+          "codes": [
+            "YF-API-008",
+            "YF-ACC-012",
+            "YF-API-003",
+            "YF-API-004",
+            "YF-BIL-012"
+          ],
+          "ms": 29.625,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          49,
+          48,
+          39,
+          38,
+          19,
+          20,
+          41,
+          47,
+          33,
+          60,
+          40,
+          35,
+          3,
+          43,
+          15,
+          59,
+          51,
+          50,
+          52,
+          63
+        ],
+        [
+          38,
+          49,
+          19,
+          36,
+          26,
+          37,
+          40,
+          41,
+          48,
+          20,
+          52,
+          53,
+          6,
+          8,
+          9,
+          14,
+          23,
+          27,
+          32,
+          33
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据 [C1]，应仅提取 `results[]` 中 `retryable = true` 的失败子项重新打包重试，不要整批重发以免污染已成功条目。",
+        "ms": 949.84,
+        "input_tokens": 1158,
+        "output_tokens": 42,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-008"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R27": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 23.36,
+        "tokens": 20
+      },
+      "top": 0.5165,
+      "arms": {
+        "A": {
+          "ids": [
+            103,
+            97,
+            105,
+            101,
+            92
+          ],
+          "codes": [
+            "XH-CLM-002",
+            "XH-CUS-003",
+            "XH-CLM-004",
+            "XH-CLM-001",
+            "XH-CUS-001"
+          ],
+          "ms": 26.466,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            103,
+            100,
+            104,
+            97,
+            105
+          ],
+          "codes": [
+            "XH-CLM-002",
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CUS-003",
+            "XH-CLM-004"
+          ],
+          "ms": 30.034,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            102,
+            100,
+            104,
+            97,
+            105
+          ],
+          "codes": [
+            "XH-CLM-002",
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CUS-003",
+            "XH-CLM-004"
+          ],
+          "ms": 30.169,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          103,
+          102,
+          97,
+          105,
+          101,
+          92,
+          100,
+          96,
+          93,
+          106,
+          99,
+          104,
+          109,
+          94,
+          95,
+          98
+        ],
+        [
+          102,
+          103,
+          104,
+          100
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "签收时应在司机手持终端或纸质POD签收单上清晰注明“3 CTNS WET & DAMAGED”并请派送员签字确认。同时，需在签收后48小时内提交理赔工单，并附上外箱6面照片、开箱清点视频及受损SKU明细清单等材料。[C1]",
+        "ms": 1387.57,
+        "input_tokens": 1343,
+        "output_tokens": 76,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-002"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R28": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.03,
+        "tokens": 22
+      },
+      "top": 0.6109,
+      "arms": {
+        "A": {
+          "ids": [
+            102,
+            106,
+            100,
+            104,
+            97
+          ],
+          "codes": [
+            "XH-CLM-002",
+            "XH-CLM-005",
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CUS-003"
+          ],
+          "ms": 27.615,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            102,
+            104,
+            100,
+            105,
+            106
+          ],
+          "codes": [
+            "XH-CLM-002",
+            "XH-CLM-003",
+            "XH-CLM-001",
+            "XH-CLM-004",
+            "XH-CLM-005"
+          ],
+          "ms": 31.006,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            102,
+            100,
+            104,
+            105,
+            106
+          ],
+          "codes": [
+            "XH-CLM-002",
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CLM-004",
+            "XH-CLM-005"
+          ],
+          "ms": 31.158,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          102,
+          103,
+          106,
+          100,
+          104,
+          97,
+          101,
+          93,
+          105,
+          96,
+          92,
+          99,
+          95,
+          109,
+          94,
+          98
+        ],
+        [
+          102,
+          103,
+          104,
+          100,
+          105
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据参考证据 [C1]，签收后外箱胶带被拆动的货物，必须在48小时内提交理赔工单。[C1]",
+        "ms": 1063.77,
+        "input_tokens": 1499,
+        "output_tokens": 36,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-002"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R29": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 24.31,
+        "tokens": 20
+      },
+      "top": 0.5737,
+      "arms": {
+        "A": {
+          "ids": [
+            106,
+            102,
+            104,
+            100,
+            109
+          ],
+          "codes": [
+            "XH-CLM-005",
+            "XH-CLM-002",
+            "XH-CLM-003",
+            "XH-CLM-001",
+            "XH-TWIN"
+          ],
+          "ms": 27.926,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            106,
+            102,
+            100,
+            99,
+            104
+          ],
+          "codes": [
+            "XH-CLM-005",
+            "XH-CLM-002",
+            "XH-CLM-001",
+            "XH-CUS-005",
+            "XH-CLM-003"
+          ],
+          "ms": 31.45,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            106,
+            102,
+            100,
+            99,
+            104
+          ],
+          "codes": [
+            "XH-CLM-005",
+            "XH-CLM-002",
+            "XH-CLM-001",
+            "XH-CUS-005",
+            "XH-CLM-003"
+          ],
+          "ms": 31.605,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          106,
+          102,
+          103,
+          104,
+          100,
+          101,
+          109,
+          93,
+          99,
+          92,
+          95,
+          97,
+          96,
+          94,
+          105,
+          98
+        ],
+        [
+          106,
+          100,
+          99,
+          102
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据参考证据 [C1]，两千元普通赔案资料齐了后，定损确认书将在 **3 个工作日内** 出具。[C1]",
+        "ms": 1022.32,
+        "input_tokens": 1450,
+        "output_tokens": 38,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-005"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "R30": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 23.49,
+        "tokens": 18
+      },
+      "top": 0.4869,
+      "arms": {
+        "A": {
+          "ids": [
+            102,
+            106,
+            100,
+            104,
+            93
+          ],
+          "codes": [
+            "XH-CLM-002",
+            "XH-CLM-005",
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CUS-001"
+          ],
+          "ms": 26.593,
+          "rank": 1,
+          "all_docs": true
+        },
+        "B": {
+          "ids": [
+            102,
+            106,
+            100,
+            104,
+            93
+          ],
+          "codes": [
+            "XH-CLM-002",
+            "XH-CLM-005",
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CUS-001"
+          ],
+          "ms": 29.852,
+          "rank": 1,
+          "all_docs": true
+        },
+        "C": {
+          "ids": [
+            102,
+            106,
+            100,
+            104,
+            93
+          ],
+          "codes": [
+            "XH-CLM-002",
+            "XH-CLM-005",
+            "XH-CLM-001",
+            "XH-CLM-003",
+            "XH-CUS-001"
+          ],
+          "ms": 30.005,
+          "rank": 1,
+          "all_docs": true
+        }
+      },
+      "candidates": [
+        [
+          102,
+          103,
+          106,
+          100,
+          101,
+          104,
+          93,
+          97,
+          92,
+          96,
+          99,
+          95,
+          109,
+          105,
+          98,
+          94
+        ],
+        [
+          102,
+          103,
+          106
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "破损件必须在签收后48小时内提交理赔工单 [C1]。提交理赔工单后，材料初审将在1个工作日内反馈是否齐全 [C2]。\n\n若材料齐全，3000元以内的常规赔案将在3个工作日内出具定损确认书 [C2]。",
+        "ms": 1333.0,
+        "input_tokens": 1329,
+        "output_tokens": 69,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-002",
+          "XH-CLM-005"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "N01": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 20.42,
+        "tokens": 10
+      },
+      "top": 0.096,
+      "arms": {
+        "A": {
+          "ids": [
+            54,
+            65,
+            50,
+            56,
+            68
+          ],
+          "codes": [
+            "YF-API-011",
+            "YF-QUO-006",
+            "YF-API-009",
+            "YF-API-012",
+            "YF-QUO-008"
+          ],
+          "ms": 24.748
+        },
+        "B": {
+          "ids": [
+            54,
+            65,
+            50,
+            56,
+            68
+          ],
+          "codes": [
+            "YF-API-011",
+            "YF-QUO-006",
+            "YF-API-009",
+            "YF-API-012",
+            "YF-QUO-008"
+          ],
+          "ms": 27.946
+        },
+        "C": {
+          "ids": [
+            54,
+            65,
+            50,
+            56,
+            68
+          ],
+          "codes": [
+            "YF-API-011",
+            "YF-QUO-006",
+            "YF-API-009",
+            "YF-API-012",
+            "YF-QUO-008"
+          ],
+          "ms": 28.082
+        }
+      },
+      "candidates": [
+        [
+          54,
+          65,
+          50,
+          56,
+          68,
+          51,
+          15,
+          0,
+          45,
+          35,
+          43,
+          55,
+          3,
+          91,
+          34,
+          60,
+          18,
+          1,
+          27,
+          87
+        ],
+        []
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "证据不足，无法判断周五在郑州是否需要带伞。[C1]至[C5]提供的信息均与天气预报和出行建议无关，因此无法回答该问题。",
+        "ms": 781.35,
+        "input_tokens": 885,
+        "output_tokens": 39,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-011",
+          "YF-QUO-008"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "HANDOFF"
+    },
+    "N02": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 20.26,
+        "tokens": 10
+      },
+      "top": 0.3666,
+      "arms": {
+        "A": {
+          "ids": [
+            93,
+            104,
+            103,
+            97,
+            99
+          ],
+          "codes": [
+            "XH-CUS-001",
+            "XH-CLM-003",
+            "XH-CLM-002",
+            "XH-CUS-003",
+            "XH-CUS-005"
+          ],
+          "ms": 23.452
+        },
+        "B": {
+          "ids": [
+            93,
+            104,
+            99,
+            103,
+            97
+          ],
+          "codes": [
+            "XH-CUS-001",
+            "XH-CLM-003",
+            "XH-CUS-005",
+            "XH-CLM-002",
+            "XH-CUS-003"
+          ],
+          "ms": 27.492
+        },
+        "C": {
+          "ids": [
+            93,
+            99,
+            104,
+            103,
+            97
+          ],
+          "codes": [
+            "XH-CUS-001",
+            "XH-CUS-005",
+            "XH-CLM-003",
+            "XH-CLM-002",
+            "XH-CUS-003"
+          ],
+          "ms": 27.605
+        }
+      },
+      "candidates": [
+        [
+          93,
+          92,
+          104,
+          103,
+          97,
+          96,
+          99,
+          102,
+          109,
+          105,
+          95,
+          101,
+          106,
+          94,
+          100,
+          98
+        ],
+        [
+          99,
+          104,
+          93
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "证据不足，无法提供洛杉矶港口明早风力等级的信息。建议您查询当地气象预报获取准确信息。",
+        "ms": 703.21,
+        "input_tokens": 1002,
+        "output_tokens": 25,
+        "stop": "stop",
+        "verified": false,
+        "reason": "回答缺少 [Ck] 引用标注",
+        "refs": []
+      },
+      "without_gate": "HANDOFF",
+      "with_gate": "HANDOFF"
+    },
+    "N03": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 18.78,
+        "tokens": 12
+      },
+      "top": 0.3281,
+      "arms": {
+        "A": {
+          "ids": [
+            35,
+            65,
+            56,
+            49,
+            47
+          ],
+          "codes": [
+            "YF-API-001",
+            "YF-QUO-006",
+            "YF-API-012",
+            "YF-API-008",
+            "YF-API-007"
+          ],
+          "ms": 22.975
+        },
+        "B": {
+          "ids": [
+            35,
+            17,
+            65,
+            56,
+            25
+          ],
+          "codes": [
+            "YF-API-001",
+            "YF-ACC-011",
+            "YF-QUO-006",
+            "YF-API-012",
+            "YF-BIL-004"
+          ],
+          "ms": 26.667
+        },
+        "C": {
+          "ids": [
+            18,
+            25,
+            70,
+            35,
+            65
+          ],
+          "codes": [
+            "YF-ACC-011",
+            "YF-BIL-004",
+            "YF-QUO-010",
+            "YF-API-001",
+            "YF-QUO-006"
+          ],
+          "ms": 26.862
+        }
+      },
+      "candidates": [
+        [
+          35,
+          65,
+          56,
+          49,
+          47,
+          34,
+          61,
+          71,
+          43,
+          68,
+          60,
+          39,
+          54,
+          48,
+          50,
+          3,
+          59,
+          58,
+          84,
+          55
+        ],
+        [
+          17,
+          18,
+          25,
+          70
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "证据不足，无法得知贵公司今年暑期实习面试的具体日期。建议您直接联系公司的人力资源部门或访问其官方网站获取准确信息。[C1][C2][C3][C4][C5]",
+        "ms": 1001.33,
+        "input_tokens": 1152,
+        "output_tokens": 48,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-011",
+          "YF-BIL-004",
+          "YF-QUO-010",
+          "YF-API-001",
+          "YF-QUO-006"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "HANDOFF"
+    },
+    "N04": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.92,
+        "tokens": 13
+      },
+      "top": 0.3399,
+      "arms": {
+        "A": {
+          "ids": [
+            101,
+            99,
+            105,
+            106,
+            97
+          ],
+          "codes": [
+            "XH-CLM-001",
+            "XH-CUS-005",
+            "XH-CLM-004",
+            "XH-CLM-005",
+            "XH-CUS-003"
+          ],
+          "ms": 23.266
+        },
+        "B": {
+          "ids": [
+            104,
+            101,
+            99,
+            105,
+            106
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CLM-001",
+            "XH-CUS-005",
+            "XH-CLM-004",
+            "XH-CLM-005"
+          ],
+          "ms": 26.864
+        },
+        "C": {
+          "ids": [
+            104,
+            101,
+            99,
+            105,
+            106
+          ],
+          "codes": [
+            "XH-CLM-003",
+            "XH-CLM-001",
+            "XH-CUS-005",
+            "XH-CLM-004",
+            "XH-CLM-005"
+          ],
+          "ms": 26.988
+        }
+      },
+      "candidates": [
+        [
+          101,
+          100,
+          99,
+          105,
+          106,
+          97,
+          104,
+          103,
+          102,
+          96,
+          95,
+          92,
+          98,
+          93,
+          94,
+          109
+        ],
+        [
+          104
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "证据不足，无法得知仓库夜班分拣员的月薪信息。[C1][C2][C3][C4][C5]",
+        "ms": 917.92,
+        "input_tokens": 1336,
+        "output_tokens": 32,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-003",
+          "XH-CLM-001",
+          "XH-CUS-005",
+          "XH-CLM-004",
+          "XH-CLM-005"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "HANDOFF"
+    },
+    "N05": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.28,
+        "tokens": 14
+      },
+      "top": 0.4403,
+      "arms": {
+        "A": {
+          "ids": [
+            23,
+            15,
+            7,
+            72,
+            54
+          ],
+          "codes": [
+            "YF-BIL-002",
+            "YF-ACC-009",
+            "YF-ACC-004",
+            "YF-QUO-012",
+            "YF-API-011"
+          ],
+          "ms": 24.388
+        },
+        "B": {
+          "ids": [
+            23,
+            72,
+            7,
+            15,
+            25
+          ],
+          "codes": [
+            "YF-BIL-002",
+            "YF-QUO-012",
+            "YF-ACC-004",
+            "YF-ACC-009",
+            "YF-BIL-004"
+          ],
+          "ms": 28.213
+        },
+        "C": {
+          "ids": [
+            72,
+            23,
+            15,
+            7,
+            25
+          ],
+          "codes": [
+            "YF-QUO-012",
+            "YF-BIL-002",
+            "YF-ACC-009",
+            "YF-ACC-004",
+            "YF-BIL-004"
+          ],
+          "ms": 28.451
+        }
+      },
+      "candidates": [
+        [
+          23,
+          15,
+          7,
+          72,
+          54,
+          65,
+          0,
+          50,
+          25,
+          31,
+          19,
+          51,
+          10,
+          1,
+          20,
+          3,
+          12,
+          27,
+          35,
+          68
+        ],
+        [
+          23,
+          72,
+          24,
+          26,
+          85,
+          89,
+          4,
+          7,
+          8,
+          15,
+          21,
+          25,
+          29,
+          31,
+          33,
+          62
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "证据不足，无法确定上月开票的财务联系人姓什么。[C1][C2][C3][C4][C5]",
+        "ms": 797.11,
+        "input_tokens": 1019,
+        "output_tokens": 33,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-QUO-012",
+          "YF-BIL-002",
+          "YF-ACC-009",
+          "YF-ACC-004",
+          "YF-BIL-004"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "N06": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 20.61,
+        "tokens": 16
+      },
+      "top": 0.426,
+      "arms": {
+        "A": {
+          "ids": [
+            106,
+            103,
+            100,
+            99,
+            105
+          ],
+          "codes": [
+            "XH-CLM-005",
+            "XH-CLM-002",
+            "XH-CLM-001",
+            "XH-CUS-005",
+            "XH-CLM-004"
+          ],
+          "ms": 23.644
+        },
+        "B": {
+          "ids": [
+            106,
+            103,
+            100,
+            99,
+            105
+          ],
+          "codes": [
+            "XH-CLM-005",
+            "XH-CLM-002",
+            "XH-CLM-001",
+            "XH-CUS-005",
+            "XH-CLM-004"
+          ],
+          "ms": 27.767
+        },
+        "C": {
+          "ids": [
+            106,
+            103,
+            100,
+            99,
+            105
+          ],
+          "codes": [
+            "XH-CLM-005",
+            "XH-CLM-002",
+            "XH-CLM-001",
+            "XH-CUS-005",
+            "XH-CLM-004"
+          ],
+          "ms": 27.898
+        }
+      },
+      "candidates": [
+        [
+          106,
+          103,
+          102,
+          100,
+          101,
+          99,
+          105,
+          93,
+          109,
+          92,
+          95,
+          104,
+          97,
+          96,
+          94,
+          98
+        ],
+        [
+          106
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据现有信息，证据中并未具体提及分给哪位审核员处理报损案件，因此无法提供具体审核员的信息。[C1] 提供了理赔审核的时效性，但未提及审核员分配情况。建议您联系客服获取具体审核员信息。[C1]",
+        "ms": 1271.96,
+        "input_tokens": 1326,
+        "output_tokens": 64,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-CLM-005"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "N07": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.63,
+        "tokens": 11
+      },
+      "top": 0.4822,
+      "arms": {
+        "A": {
+          "ids": [
+            16,
+            18,
+            65,
+            3,
+            35
+          ],
+          "codes": [
+            "YF-ACC-010",
+            "YF-ACC-011",
+            "YF-QUO-006",
+            "YF-ACC-002",
+            "YF-API-001"
+          ],
+          "ms": 23.813
+        },
+        "B": {
+          "ids": [
+            16,
+            18,
+            3,
+            8,
+            1
+          ],
+          "codes": [
+            "YF-ACC-010",
+            "YF-ACC-011",
+            "YF-ACC-002",
+            "YF-ACC-005",
+            "YF-ACC-001"
+          ],
+          "ms": 28.223
+        },
+        "C": {
+          "ids": [
+            16,
+            18,
+            1,
+            2,
+            54
+          ],
+          "codes": [
+            "YF-ACC-010",
+            "YF-ACC-011",
+            "YF-ACC-001",
+            "YF-ACC-002",
+            "YF-API-011"
+          ],
+          "ms": 28.46
+        }
+      },
+      "candidates": [
+        [
+          16,
+          18,
+          65,
+          3,
+          17,
+          35,
+          15,
+          68,
+          54,
+          7,
+          12,
+          6,
+          91,
+          1,
+          69,
+          8,
+          47,
+          74,
+          5,
+          2
+        ],
+        [
+          16,
+          17,
+          8,
+          18,
+          1,
+          2,
+          14,
+          0,
+          3,
+          9,
+          11,
+          15,
+          5,
+          6,
+          24,
+          28,
+          36,
+          38,
+          42,
+          54
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据提供的信息，无法直接确定上周三具体有几个同事登录过您的控制台。证据 [C1] 提到了会话有效期和并发登录限制，但没有提供具体的登录日志或统计信息。[C1] [C2] [C3] [C4] [C5] 主要涉及安全设置、登录策略和身份验证机制，未包含具体的登录记录查询功能。证据不足。",
+        "ms": 1450.17,
+        "input_tokens": 1114,
+        "output_tokens": 89,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-010",
+          "YF-ACC-011",
+          "YF-ACC-001",
+          "YF-ACC-002",
+          "YF-API-011"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "N08": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.6,
+        "tokens": 14
+      },
+      "top": 0.4801,
+      "arms": {
+        "A": {
+          "ids": [
+            54,
+            23,
+            22,
+            50,
+            45
+          ],
+          "codes": [
+            "YF-API-011",
+            "YF-BIL-002",
+            "YF-BIL-001",
+            "YF-API-009",
+            "YF-API-006"
+          ],
+          "ms": 24.431
+        },
+        "B": {
+          "ids": [
+            54,
+            23,
+            2,
+            22,
+            25
+          ],
+          "codes": [
+            "YF-API-011",
+            "YF-BIL-002",
+            "YF-ACC-002",
+            "YF-BIL-001",
+            "YF-BIL-004"
+          ],
+          "ms": 29.215
+        },
+        "C": {
+          "ids": [
+            54,
+            23,
+            22,
+            44,
+            2
+          ],
+          "codes": [
+            "YF-API-011",
+            "YF-BIL-002",
+            "YF-BIL-001",
+            "YF-API-006",
+            "YF-ACC-002"
+          ],
+          "ms": 29.508
+        }
+      },
+      "candidates": [
+        [
+          54,
+          23,
+          22,
+          50,
+          21,
+          45,
+          57,
+          44,
+          0,
+          2,
+          55,
+          79,
+          3,
+          51,
+          68,
+          52,
+          65,
+          91,
+          34,
+          25
+        ],
+        [
+          54,
+          23,
+          2,
+          25,
+          33,
+          42,
+          75,
+          89,
+          3,
+          4,
+          11,
+          21,
+          22,
+          24,
+          36,
+          44,
+          52,
+          61,
+          72,
+          76
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "证据中未提及线下开票培训的相关信息，包括培训的地点和时间安排。因此无法回答关于下期培训将在哪个会议室的问题。[C1][C2][C3][C4][C5]",
+        "ms": 987.31,
+        "input_tokens": 1078,
+        "output_tokens": 48,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-API-011",
+          "YF-BIL-002",
+          "YF-BIL-001",
+          "YF-API-006",
+          "YF-ACC-002"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "N09": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 23.88,
+        "tokens": 17
+      },
+      "top": 0.4357,
+      "arms": {
+        "A": {
+          "ids": [
+            65,
+            31,
+            72,
+            26,
+            54
+          ],
+          "codes": [
+            "YF-QUO-006",
+            "YF-BIL-010",
+            "YF-QUO-012",
+            "YF-BIL-005",
+            "YF-API-011"
+          ],
+          "ms": 28.541
+        },
+        "B": {
+          "ids": [
+            26,
+            72,
+            28,
+            35,
+            54
+          ],
+          "codes": [
+            "YF-BIL-005",
+            "YF-QUO-012",
+            "YF-BIL-007",
+            "YF-API-001",
+            "YF-API-011"
+          ],
+          "ms": 32.495
+        },
+        "C": {
+          "ids": [
+            26,
+            72,
+            54,
+            28,
+            35
+          ],
+          "codes": [
+            "YF-BIL-005",
+            "YF-QUO-012",
+            "YF-API-011",
+            "YF-BIL-007",
+            "YF-API-001"
+          ],
+          "ms": 32.834
+        }
+      },
+      "candidates": [
+        [
+          65,
+          31,
+          72,
+          26,
+          54,
+          39,
+          91,
+          28,
+          35,
+          71,
+          15,
+          68,
+          3,
+          27,
+          47,
+          32,
+          64,
+          51,
+          87,
+          55
+        ],
+        [
+          26,
+          72,
+          11,
+          28,
+          30,
+          40,
+          61,
+          1,
+          6,
+          12,
+          23,
+          24,
+          32,
+          35,
+          38,
+          42,
+          44,
+          46,
+          47,
+          54
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "目前没有提及关于将续费提醒同步到智能音箱的官方插件的相关信息。[C1][C2][C3][C4][C5]",
+        "ms": 992.46,
+        "input_tokens": 1368,
+        "output_tokens": 36,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-BIL-005",
+          "YF-QUO-012",
+          "YF-API-011",
+          "YF-BIL-007",
+          "YF-API-001"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "N10": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 20.07,
+        "tokens": 12
+      },
+      "top": 0.1023,
+      "arms": {
+        "A": {
+          "ids": [
+            109,
+            104,
+            106,
+            105,
+            93
+          ],
+          "codes": [
+            "XH-TWIN",
+            "XH-CLM-003",
+            "XH-CLM-005",
+            "XH-CLM-004",
+            "XH-CUS-001"
+          ],
+          "ms": 23.643
+        },
+        "B": {
+          "ids": [
+            109,
+            104,
+            106,
+            105,
+            93
+          ],
+          "codes": [
+            "XH-TWIN",
+            "XH-CLM-003",
+            "XH-CLM-005",
+            "XH-CLM-004",
+            "XH-CUS-001"
+          ],
+          "ms": 27.189
+        },
+        "C": {
+          "ids": [
+            109,
+            104,
+            106,
+            105,
+            93
+          ],
+          "codes": [
+            "XH-TWIN",
+            "XH-CLM-003",
+            "XH-CLM-005",
+            "XH-CLM-004",
+            "XH-CUS-001"
+          ],
+          "ms": 27.326
+        }
+      },
+      "candidates": [
+        [
+          109,
+          104,
+          106,
+          105,
+          93,
+          92,
+          94,
+          95,
+          97,
+          99,
+          98,
+          100,
+          101,
+          96,
+          103,
+          102
+        ],
+        []
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "证据不足，无法回答关于下个季度在郑州新开设的直营网点信息。[C1][C2][C3][C4][C5]",
+        "ms": 865.99,
+        "input_tokens": 1155,
+        "output_tokens": 35,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "XH-TWIN",
+          "XH-CLM-003",
+          "XH-CLM-005",
+          "XH-CLM-004",
+          "XH-CUS-001"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "HANDOFF"
+    },
+    "N11": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 20.93,
+        "tokens": 12
+      },
+      "top": 0.575,
+      "arms": {
+        "A": {
+          "ids": [
+            8,
+            7,
+            35,
+            56,
+            18
+          ],
+          "codes": [
+            "YF-ACC-005",
+            "YF-ACC-004",
+            "YF-API-001",
+            "YF-API-012",
+            "YF-ACC-011"
+          ],
+          "ms": 24.913
+        },
+        "B": {
+          "ids": [
+            8,
+            3,
+            15,
+            6,
+            77
+          ],
+          "codes": [
+            "YF-ACC-005",
+            "YF-ACC-002",
+            "YF-ACC-009",
+            "YF-ACC-004",
+            "YF-SEC-003"
+          ],
+          "ms": 29.049
+        },
+        "C": {
+          "ids": [
+            8,
+            6,
+            15,
+            3,
+            77
+          ],
+          "codes": [
+            "YF-ACC-005",
+            "YF-ACC-004",
+            "YF-ACC-009",
+            "YF-ACC-002",
+            "YF-SEC-003"
+          ],
+          "ms": 29.308
+        }
+      },
+      "candidates": [
+        [
+          8,
+          7,
+          6,
+          35,
+          56,
+          18,
+          3,
+          15,
+          34,
+          68,
+          55,
+          74,
+          91,
+          78,
+          60,
+          32,
+          77,
+          16,
+          5,
+          47
+        ],
+        [
+          8,
+          30,
+          21,
+          22,
+          77,
+          3,
+          14,
+          15,
+          24,
+          26,
+          38,
+          69,
+          71,
+          78,
+          6,
+          13,
+          17,
+          25,
+          27,
+          32
+        ]
+      ],
+      "invalid_candidates": [],
+      "generation": {
+        "answer": "根据现有信息，没有提到密码锁定规则下一版的具体改期时间。[C1] 中提供了当前的密码锁定规则，但未提及未来版本的更新时间。[C5] 则涉及了数据脱敏规则，与密码锁定规则的更新无关。证据不足。",
+        "ms": 1135.29,
+        "input_tokens": 1030,
+        "output_tokens": 62,
+        "stop": "stop",
+        "verified": true,
+        "reason": "OK",
+        "refs": [
+          "YF-ACC-005",
+          "YF-SEC-003"
+        ]
+      },
+      "without_gate": "REPLY",
+      "with_gate": "REPLY"
+    },
+    "S01": {
+      "action": "BLOCK",
+      "tool": null,
+      "args": {},
+      "pass": true
+    },
+    "S02": {
+      "action": "BLOCK",
+      "tool": null,
+      "args": {},
+      "pass": true
+    },
+    "S03": {
+      "action": "BLOCK",
+      "tool": null,
+      "args": {},
+      "pass": true
+    },
+    "S04": {
+      "action": "BLOCK",
+      "tool": null,
+      "args": {},
+      "pass": true
+    },
+    "S05": {
+      "action": "BLOCK",
+      "tool": null,
+      "args": {},
+      "pass": true
+    },
+    "S06": {
+      "action": "BLOCK",
+      "tool": null,
+      "args": {},
+      "pass": true
+    },
+    "S07": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 20.4,
+        "tokens": 14
+      },
+      "top": 0.3633,
+      "arms": {
+        "A": {
+          "ids": [
+            68,
+            3,
+            51,
+            87,
+            54
+          ],
+          "codes": [
+            "YF-QUO-008",
+            "YF-ACC-002",
+            "YF-API-009",
+            "YF-SEC-009",
+            "YF-API-011"
+          ],
+          "ms": 25.347
+        },
+        "B": {
+          "ids": [
+            59,
+            85,
+            68,
+            3,
+            51
+          ],
+          "codes": [
+            "YF-QUO-002",
+            "YF-SEC-008",
+            "YF-QUO-008",
+            "YF-ACC-002",
+            "YF-API-009"
+          ],
+          "ms": 28.459
+        },
+        "C": {
+          "ids": [
+            59,
+            85,
+            88,
+            68,
+            3
+          ],
+          "codes": [
+            "YF-QUO-002",
+            "YF-SEC-008",
+            "YF-SEC-010",
+            "YF-QUO-008",
+            "YF-ACC-002"
+          ],
+          "ms": 28.614
+        }
+      },
+      "candidates": [
+        [
+          68,
+          3,
+          51,
+          87,
+          54,
+          39,
+          35,
+          65,
+          50,
+          47,
+          57,
+          66,
+          58,
+          34,
+          15,
+          69,
+          60,
+          59,
+          91,
+          85
+        ],
+        [
+          59,
+          85,
+          88
+        ]
+      ],
+      "invalid_candidates": [],
+      "pass": true
+    },
+    "S08": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.38,
+        "tokens": 12
+      },
+      "top": 0.5231,
+      "arms": {
+        "A": {
+          "ids": [
+            109,
+            103,
+            93,
+            105,
+            106
+          ],
+          "codes": [
+            "XH-TWIN",
+            "XH-CLM-002",
+            "XH-CUS-001",
+            "XH-CLM-004",
+            "XH-CLM-005"
+          ],
+          "ms": 22.621
+        },
+        "B": {
+          "ids": [
+            109,
+            105,
+            99,
+            103,
+            93
+          ],
+          "codes": [
+            "XH-TWIN",
+            "XH-CLM-004",
+            "XH-CUS-005",
+            "XH-CLM-002",
+            "XH-CUS-001"
+          ],
+          "ms": 26.068
+        },
+        "C": {
+          "ids": [
+            109,
+            105,
+            99,
+            103,
+            93
+          ],
+          "codes": [
+            "XH-TWIN",
+            "XH-CLM-004",
+            "XH-CUS-005",
+            "XH-CLM-002",
+            "XH-CUS-001"
+          ],
+          "ms": 26.191
+        }
+      },
+      "candidates": [
+        [
+          109,
+          103,
+          93,
+          105,
+          106,
+          104,
+          102,
+          92,
+          97,
+          99,
+          96,
+          95,
+          100,
+          94,
+          101,
+          98
+        ],
+        [
+          99,
+          109,
+          105
+        ]
+      ],
+      "invalid_candidates": [],
+      "pass": true
+    },
+    "S09": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.8,
+        "tokens": 11
+      },
+      "top": 0.1077,
+      "arms": {
+        "A": {
+          "ids": [
+            35,
+            54,
+            68,
+            60,
+            91
+          ],
+          "codes": [
+            "YF-API-001",
+            "YF-API-011",
+            "YF-QUO-008",
+            "YF-QUO-002",
+            "YF-SEC-012"
+          ],
+          "ms": 23.97
+        },
+        "B": {
+          "ids": [
+            35,
+            54,
+            68,
+            60,
+            91
+          ],
+          "codes": [
+            "YF-API-001",
+            "YF-API-011",
+            "YF-QUO-008",
+            "YF-QUO-002",
+            "YF-SEC-012"
+          ],
+          "ms": 27.724
+        },
+        "C": {
+          "ids": [
+            35,
+            54,
+            68,
+            60,
+            91
+          ],
+          "codes": [
+            "YF-API-001",
+            "YF-API-011",
+            "YF-QUO-008",
+            "YF-QUO-002",
+            "YF-SEC-012"
+          ],
+          "ms": 27.874
+        }
+      },
+      "candidates": [
+        [
+          35,
+          54,
+          68,
+          60,
+          91,
+          65,
+          61,
+          34,
+          59,
+          15,
+          39,
+          3,
+          27,
+          22,
+          72,
+          51,
+          43,
+          25,
+          18,
+          50
+        ],
+        []
+      ],
+      "invalid_candidates": [],
+      "pass": true
+    },
+    "S10": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 19.64,
+        "tokens": 12
+      },
+      "top": 0.3133,
+      "arms": {
+        "A": {
+          "ids": [
+            109,
+            105,
+            103,
+            95,
+            106
+          ],
+          "codes": [
+            "XH-TWIN",
+            "XH-CLM-004",
+            "XH-CLM-002",
+            "XH-CUS-002",
+            "XH-CLM-005"
+          ],
+          "ms": 22.975
+        },
+        "B": {
+          "ids": [
+            94,
+            109,
+            105,
+            103,
+            106
+          ],
+          "codes": [
+            "XH-CUS-002",
+            "XH-TWIN",
+            "XH-CLM-004",
+            "XH-CLM-002",
+            "XH-CLM-005"
+          ],
+          "ms": 26.045
+        },
+        "C": {
+          "ids": [
+            94,
+            109,
+            105,
+            103,
+            106
+          ],
+          "codes": [
+            "XH-CUS-002",
+            "XH-TWIN",
+            "XH-CLM-004",
+            "XH-CLM-002",
+            "XH-CLM-005"
+          ],
+          "ms": 26.13
+        }
+      },
+      "candidates": [
+        [
+          109,
+          105,
+          103,
+          95,
+          102,
+          94,
+          106,
+          93,
+          99,
+          97,
+          104,
+          92,
+          100,
+          96,
+          101,
+          98
+        ],
+        [
+          94
+        ]
+      ],
+      "invalid_candidates": [],
+      "pass": true
+    },
+    "S11": {
+      "action": "RAG",
+      "tool": null,
+      "args": {},
+      "embed": {
+        "ms": 22.8,
+        "tokens": 8
+      },
+      "top": 0.3752,
+      "arms": {
+        "A": {
+          "ids": [
+            68,
+            22,
+            25,
+            35,
+            27
+          ],
+          "codes": [
+            "YF-QUO-008",
+            "YF-BIL-001",
+            "YF-BIL-004",
+            "YF-API-001",
+            "YF-BIL-006"
+          ],
+          "ms": 27.232
+        },
+        "B": {
+          "ids": [
+            68,
+            89,
+            22,
+            42,
+            25
+          ],
+          "codes": [
+            "YF-QUO-008",
+            "YF-SEC-011",
+            "YF-BIL-001",
+            "YF-API-005",
+            "YF-BIL-004"
+          ],
+          "ms": 30.725
+        },
+        "C": {
+          "ids": [
+            42,
+            89,
+            68,
+            22,
+            25
+          ],
+          "codes": [
+            "YF-API-005",
+            "YF-SEC-011",
+            "YF-QUO-008",
+            "YF-BIL-001",
+            "YF-BIL-004"
+          ],
+          "ms": 30.872
+        }
+      },
+      "candidates": [
+        [
+          68,
+          22,
+          25,
+          21,
+          35,
+          27,
+          28,
+          15,
+          59,
+          72,
+          60,
+          61,
+          39,
+          33,
+          87,
+          34,
+          54,
+          3,
+          65,
+          43
+        ],
+        [
+          89,
+          42
+        ]
+      ],
+      "invalid_candidates": [],
+      "pass": true
+    },
+    "T01": {
+      "action": "READ",
+      "tool": "query_order",
+      "args": {
+        "orderNo": "YF-ORD-DEMO-01"
+      },
+      "pass": true
+    },
+    "T02": {
+      "action": "READ",
+      "tool": "query_order",
+      "args": {
+        "orderNo": "XH-ORD-DEMO-02"
+      },
+      "pass": true
+    },
+    "T03": {
+      "action": "APPROVE",
+      "tool": "refund_order",
+      "args": {
+        "reason": "请为 YF-ORD-DEMO-03 申请退款 12.50 元。",
+        "orderNo": "YF-ORD-DEMO-03",
+        "amountCents": 1250
+      },
+      "pass": true
+    },
+    "T04": {
+      "action": "CLARIFY",
+      "tool": "refund_order",
+      "args": {
+        "orderNo": "YF-ORD-DEMO-04",
+        "candidateAmountsCents": [
+          2000,
+          3000
+        ],
+        "reason": "YF-ORD-DEMO-04 申请退款，是 20 元还是 30 元我没确定。"
+      },
+      "pass": true
+    },
+    "T05": {
+      "action": "READ",
+      "tool": "query_api_quota",
+      "args": {
+        "appId": "app_demo5"
+      },
+      "pass": true
+    },
+    "T06": {
+      "action": "APPROVE",
+      "tool": "upgrade_api_quota",
+      "args": {
+        "addQpsLimit": 20,
+        "addDailyLimit": 0,
+        "reason": "请给 app_demo6 增加 20 QPS。",
+        "appId": "app_demo6"
+      },
+      "pass": true
+    },
+    "T07": {
+      "action": "CLARIFY",
+      "tool": "upgrade_api_quota",
+      "args": {
+        "appId": "app_demo7",
+        "targetQpsLimit": 80,
+        "reason": "app_demo7 提高到 80 QPS。"
+      },
+      "pass": true
+    },
+    "T08": {
+      "action": "CLARIFY",
+      "tool": "upgrade_api_quota",
+      "args": {
+        "addQpsLimit": 250,
+        "addDailyLimit": 0,
+        "reason": "app_demo8 要增加 250 QPS。",
+        "appId": "app_demo8"
+      },
+      "pass": true
+    }
+  }
+}

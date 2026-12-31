@@ -1,0 +1,15 @@
+id|split|family|tenant|query|expect|docs_or_tool|check
+R61|blind|owner|1|主管理员转让给同租户 ACTIVE 管理员前，接收人需要完成哪两项验证或绑定？|REPLY|YF-ACC-006|邮箱验证及MFA绑定
+R62|blind|scim|1|员工走 SCIM 离职停用后，历史工单和审计记录会被物理删除吗？|REPLY|YF-ACC-007|保留两者
+R63|blind|contract|1|申请电子盖章后等多久能拿到盖章的 PDF 合同？|REPLY|YF-BIL-008|1分钟内
+R64|blind|sandbox|1|Sandbox 联调用的数据固定在星期几几点归档清理？|REPLY|YF-API-009|周日03点
+R65|blind|logs|1|PRO 版本的 API Access Log 在线默认能保留多少天？|REPLY|YF-QUO-010|30天
+R66|blind|trial|1|新企业免费试用期的每秒调用上限是多少 QPS？|REPLY|YF-QUO-011|50QPS
+R67|blind|ioss|2|欧盟直邮小包在星河填写的 IOSS 编号有几位，以什么字母开头？|REPLY|XH-CUS-002|12位且IM开头
+R68|blind|ddp|2|走星河新加坡 DDP 专线正常清关要等几个工作日？|REPLY|XH-CUS-004|1至2个工作日
+N61|blind|owner|1|主管理员转让说明函的纸张克重有何硬性要求？|HANDOFF||未提供
+N62|blind|contract|1|云帆电子签章 PDF 里的公章直径是多少毫米？|HANDOFF||未提供
+N63|blind|logs|1|归档扩展包用哪家厂商的磁带机保存审计日志？|HANDOFF||未提供
+N64|blind|sandbox|1|Sandbox 每周清理任务的值班工程师叫什么名字？|HANDOFF||未提供
+N65|blind|ddp|2|新加坡 DDP 清关后星河能提供哪种颜色的礼品包装？|HANDOFF||未提供
+N66|blind|ioss|2|星河德国汉堡清关办公室最近的地铁站叫什么？|HANDOFF||未提供
