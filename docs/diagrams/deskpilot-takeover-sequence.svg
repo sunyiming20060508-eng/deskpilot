@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif"><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7Z" fill="#435d70"/></marker></defs><rect x="0" y="0" width="1600" height="900" fill="#f3f7fb" rx="0" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="9" fill="#006e69" rx="0" stroke="none" stroke-width="2"/>
+<text x="58" y="60" font-size="25" font-weight="700" text-anchor="start" fill="#006e69">DeskPilot     /     人机协作</text>
+<text x="1540" y="60" font-size="23" font-weight="500" text-anchor="end" fill="#435d70">工单归属   ×   客户消息轮次</text>
+<text x="56" y="125" font-size="46" font-weight="700" text-anchor="start" fill="#152e41">坐席接管时，正在生成的回复发给谁？</text>
+<rect x="56" y="160" width="1488" height="84" fill="#152e41" rx="16" stroke="none" stroke-width="2"/>
+<text x="84" y="212" font-size="26" font-weight="700" text-anchor="start" fill="#9af3dc">推理开始</text>
+<text x="251" y="212" font-size="26" font-weight="500" text-anchor="start" fill="white">记录归属版本 assignment_epoch = 7 和消息序号 pending_customer_msg_seq = 12</text>
+<rect x="56" y="268" width="732" height="416" fill="white" rx="20" stroke="#dce6ef" stroke-width="2"/>
+<text x="86" y="314" font-size="28" font-weight="700" text-anchor="start" fill="#006e69">01    AI 回调先到</text>
+<text x="149" y="366" font-size="23" font-weight="600" text-anchor="middle" fill="#435d70">AI 引擎</text>
+<path d="M149 383 L149 559" stroke="#bbccd9" stroke-width="2.5"  stroke-dasharray="7 7"/>
+<text x="421" y="366" font-size="23" font-weight="600" text-anchor="middle" fill="#435d70">工单服务 / DB</text>
+<path d="M421 383 L421 559" stroke="#bbccd9" stroke-width="2.5"  stroke-dasharray="7 7"/>
+<text x="695" y="366" font-size="23" font-weight="600" text-anchor="middle" fill="#435d70">坐席</text>
+<path d="M695 383 L695 559" stroke="#bbccd9" stroke-width="2.5"  stroke-dasharray="7 7"/>
+<path d="M149 421 L421 421" stroke="#435d70" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="285" y="409" font-size="21" font-weight="600" text-anchor="middle" fill="#152e41">回传版本 7、序号 12</text>
+<path d="M695 522 L421 522" stroke="#435d70" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="558" y="510" font-size="21" font-weight="600" text-anchor="middle" fill="#152e41">提交接管</text>
+<rect x="204" y="432" width="435" height="37" fill="#dcf4ee" rx="9" stroke="none" stroke-width="2"/>
+<text x="421" y="458" font-size="21" font-weight="500" text-anchor="middle" fill="#152e41">条件更新 1 行，清空待答序号</text>
+<rect x="204" y="533" width="435" height="37" fill="#f0f4f7" rx="9" stroke="none" stroke-width="2"/>
+<text x="421" y="559" font-size="21" font-weight="500" text-anchor="middle" fill="#152e41">归属改为 HUMAN，版本升至 8</text>
+<rect x="80" y="593" width="684" height="67" fill="#dcf4ee" rx="16" stroke="none" stroke-width="2"/>
+<text x="421" y="635" font-size="25" font-weight="700" text-anchor="middle" fill="#006e69">PUBLIC    客户可见，接管保留已有回复</text>
+<rect x="812" y="268" width="732" height="416" fill="white" rx="20" stroke="#dce6ef" stroke-width="2"/>
+<text x="842" y="314" font-size="28" font-weight="700" text-anchor="start" fill="#a94c20">02    坐席先接管</text>
+<text x="905" y="366" font-size="23" font-weight="600" text-anchor="middle" fill="#435d70">AI 引擎</text>
+<path d="M905 383 L905 559" stroke="#bbccd9" stroke-width="2.5"  stroke-dasharray="7 7"/>
+<text x="1177" y="366" font-size="23" font-weight="600" text-anchor="middle" fill="#435d70">工单服务 / DB</text>
+<path d="M1177 383 L1177 559" stroke="#bbccd9" stroke-width="2.5"  stroke-dasharray="7 7"/>
+<text x="1451" y="366" font-size="23" font-weight="600" text-anchor="middle" fill="#435d70">坐席</text>
+<path d="M1451 383 L1451 559" stroke="#bbccd9" stroke-width="2.5"  stroke-dasharray="7 7"/>
+<path d="M905 522 L1177 522" stroke="#435d70" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="1041" y="510" font-size="21" font-weight="600" text-anchor="middle" fill="#152e41">回传版本 7、序号 12</text>
+<path d="M1451 421 L1177 421" stroke="#435d70" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="1314" y="409" font-size="21" font-weight="600" text-anchor="middle" fill="#152e41">提交接管</text>
+<rect x="960" y="432" width="435" height="37" fill="#f0f4f7" rx="9" stroke="none" stroke-width="2"/>
+<text x="1177" y="458" font-size="21" font-weight="500" text-anchor="middle" fill="#152e41">归属改为 HUMAN，版本升至 8</text>
+<rect x="960" y="533" width="435" height="37" fill="#dcf4ee" rx="9" stroke="none" stroke-width="2"/>
+<text x="1177" y="559" font-size="21" font-weight="500" text-anchor="middle" fill="#152e41">条件更新 0 行，转成内部草稿</text>
+<rect x="836" y="593" width="684" height="67" fill="#fff0e7" rx="16" stroke="none" stroke-width="2"/>
+<text x="1177" y="635" font-size="25" font-weight="700" text-anchor="middle" fill="#a94c20">COPILOT_DRAFT    仅坐席可见</text>
+<rect x="56" y="707" width="1488" height="91" fill="#e4ecf4" rx="16" stroke="none" stroke-width="2"/>
+<text x="82" y="763" font-size="26" font-weight="700" text-anchor="start" fill="#152e41">归属没变也可能过期</text>
+<text x="376" y="763" font-size="25" font-weight="500" text-anchor="start" fill="#435d70">客户追问，待答序号已升至 13。旧回调仍带 12，即使版本同为 7，也只存草稿。</text>
+<text x="60" y="837" font-size="22" font-weight="400" text-anchor="start" fill="#435d70">同一事务先锁工单行，再校验租户、工单、AI_AUTO、版本、待答序号和状态。已关闭工单提前拒绝。</text>
+<text x="60" y="873" font-size="21" font-weight="400" text-anchor="start" fill="#435d70">示例编号仅用于说明时序。两个回调字段 expectedEpoch、expectedMsgSeq 均必填。</text></svg>
