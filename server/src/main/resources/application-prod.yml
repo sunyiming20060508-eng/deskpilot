@@ -1,0 +1,10 @@
+# Production profile: clean schema-only Flyway migrations (zero demo seed data)
+spring:
+  flyway:
+    baseline-on-migrate: false
+    locations: ${FLYWAY_LOCATIONS:classpath:db/prod,classpath:db/common}
+
+deskpilot:
+  deployment:
+    mode: ${DESKPILOT_DEPLOYMENT_MODE:HUMAN_ONLY}
+    allow-mock-tools: false
